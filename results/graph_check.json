@@ -1,0 +1,7 @@
+{
+  "router": "R7 gate + cascade",
+  "n": 1000,
+  "same_route": 1000,
+  "different": 0,
+  "differences": []
+}

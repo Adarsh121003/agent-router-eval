@@ -1,0 +1,44 @@
+{
+  "cpu": "11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz",
+  "cpu_threads": 8,
+  "ram_gb": 30.7,
+  "gpu": "none used (CPU only)",
+  "os": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "python": "3.11.9",
+  "packages": {
+    "langgraph": "1.3.3",
+    "langchain-core": "1.9.5",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scipy": "1.17.1",
+    "requests": "2.34.2"
+  },
+  "ollama": "0.18.2",
+  "llm_model": "qwen2.5:3b",
+  "embed_model": "nomic-embed-text",
+  "model_digests": {
+    "qwen2.5:3b": "357c53fb659c",
+    "nomic-embed-text:latest": "0a109f422b47"
+  },
+  "seed": 42,
+  "timing": "single thread, sequential, wall clock around router.route() incl. local HTTP call",
+  "warmup_requests_per_router": 20,
+  "fast_router_order": "shuffled per request, seed 42",
+  "llm_router_order": "separate passes, pass order shuffled with seed 42",
+  "timing_pass": {
+    "requests_per_router": 200,
+    "sample": "random 200 of the 1,000 test requests, seed 42",
+    "load1_median_fast_routers": 1.61,
+    "load1_median_llm_routers": 3.66,
+    "note": "started only when the 1-minute load average was below 1.5; during LLM passes the load comes mostly from Ollama itself"
+  },
+  "llm_options": {
+    "format": "json",
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 32,
+    "num_ctx": 4096
+  },
+  "embed_prefix": "classification: "
+}

@@ -1,0 +1,7 @@
+gold,cards,payments,topup_cash,account,fees_fx,none
+cards,120,2,6,15,2,15
+payments,6,127,8,5,10,4
+topup_cash,8,7,132,8,0,5
+account,2,0,0,144,2,12
+fees_fx,1,7,18,0,132,2
+none,1,0,0,2,0,197

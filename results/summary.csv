@@ -1,0 +1,10 @@
+router,n,accuracy_all,accuracy_in_scope,macro_f1_agents,none_precision,none_recall,none_f1,oos_sent_to_agent,in_scope_refused,invalid,accuracy_all_ci_low,accuracy_all_ci_high,latency_p50_ms,latency_p95_ms,latency_source,latency_n,load1_median_during_timing,llm_calls_per_1000,mean_prompt_tokens_evaluated
+R1 keywords,1000,0.8220,0.7925,0.8314,0.7094,0.9400,0.8086,0.0600,0.0963,0,0.7990,0.8440,0.0274,0.0592,timing pass (quiet machine),200,1.6079,0.0000,
+R2 LLM zero-shot,1000,0.8640,0.8450,0.8578,0.8868,0.9400,0.9126,0.0600,0.0300,0,0.8420,0.8860,1371.1497,2095.2449,timing pass (quiet machine),200,3.2192,1000.0000,320.1180
+R3 LLM few-shot,1000,0.8520,0.8187,0.8383,0.8383,0.9850,0.9057,0.0150,0.0475,0,0.8290,0.8730,1372.1629,1986.0491,timing pass (quiet machine),200,3.7749,1000.0000,582.1180
+R4 embedding centroid,1000,0.8430,0.8125,0.8181,0.9369,0.9650,0.9507,0.0350,0.0163,0,0.8210,0.8650,35.8097,54.8703,timing pass (quiet machine),200,1.6079,0.0000,
+R5 logreg (10/intent),1000,0.8470,0.8750,0.8997,0.7696,0.7350,0.7519,0.2650,0.0550,0,0.8250,0.8700,36.2782,53.3694,timing pass (quiet machine),200,1.6079,0.0000,
+R5 logreg (50/intent),1000,0.8780,0.9325,0.9509,0.8098,0.6600,0.7273,0.3400,0.0387,0,0.8590,0.8990,36.1202,57.8757,timing pass (quiet machine),200,1.6079,0.0000,
+R5 logreg (all),1000,0.8970,0.9213,0.9521,0.7547,0.8000,0.7767,0.2000,0.0650,0,0.8770,0.9170,36.0865,57.9357,timing pass (quiet machine),200,1.6079,0.0000,
+R6 cascade (R5 -> R3),1000,0.9220,0.9487,0.9547,0.9422,0.8150,0.8740,0.1850,0.0125,0,0.9060,0.9370,38.3450,1393.1509,"timing pass (quiet machine), R5 + R3 when escalated",200,1.6079,222.0000,
+R7 gate + cascade,1000,0.9460,0.9487,0.9547,0.9492,0.9350,0.9421,0.0650,0.0125,0,0.9320,0.9590,36.4629,1131.5668,"timing pass (quiet machine), R5 + R3 when escalated",200,1.6079,75.0000,

@@ -1,0 +1,500 @@
+{"source": "banking77/train", "source_row": 4133, "text": "Can I have a Visa card?", "intent": "visa_or_mastercard", "route": "cards", "id": "d0000"}
+{"source": "banking77/train", "source_row": 2882, "text": "What types of currencies do you accept?", "intent": "supported_cards_and_currencies", "route": "fees_fx", "id": "d0001"}
+{"source": "clinc150/validation", "source_row": 43, "text": "10 minutes is what the timer should be set at", "intent": "timer", "route": "none", "oos_type": "unrelated_domain", "id": "d0002"}
+{"source": "banking77/train", "source_row": 6921, "text": "I have been travelling overseas and I need to change my PIN. Can you tell me how this is done?", "intent": "change_pin", "route": "cards", "id": "d0003"}
+{"source": "banking77/train", "source_row": 2564, "text": "There was an extra charge when I used my card", "intent": "card_payment_fee_charged", "route": "fees_fx", "id": "d0004"}
+{"source": "banking77/train", "source_row": 8417, "text": "Please explain how I use the disposable cards?", "intent": "get_disposable_virtual_card", "route": "cards", "id": "d0005"}
+{"source": "banking77/train", "source_row": 1384, "text": "How do I change my currency to another?", "intent": "exchange_via_app", "route": "fees_fx", "id": "d0006"}
+{"source": "banking77/train", "source_row": 3287, "text": "Do you not accept crypto transfers from certain places? Because when I tried to do a top up the money just disappeared. Im not sure what to do or what I'm doing wrong, please help.", "intent": "top_up_reverted", "route": "topup_cash", "id": "d0007"}
+{"source": "clinc150/validation", "source_row": 3088, "text": "are white and brown eggs any different", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0008"}
+{"source": "banking77/train", "source_row": 4540, "text": "The card has suffered a security breach.", "intent": "compromised_card", "route": "cards", "id": "d0009"}
+{"source": "banking77/train", "source_row": 9980, "text": "What are the countries you support.", "intent": "country_support", "route": "account", "id": "d0010"}
+{"source": "banking77/train", "source_row": 6634, "text": "When can I use money sent to my account?", "intent": "transfer_timing", "route": "payments", "id": "d0011"}
+{"source": "banking77/train", "source_row": 6201, "text": "What do I do to close my account?", "intent": "terminate_account", "route": "account", "id": "d0012"}
+{"source": "clinc150/validation", "source_row": 3005, "text": "what is the name of the 13th president", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0013"}
+{"source": "banking77/train", "source_row": 8988, "text": "is there a frequent currency discount?", "intent": "exchange_charge", "route": "fees_fx", "id": "d0014"}
+{"source": "banking77/train", "source_row": 2989, "text": "Do I have to top up in euros if I use a card, or can I use a different currency?", "intent": "supported_cards_and_currencies", "route": "fees_fx", "id": "d0015"}
+{"source": "banking77/train", "source_row": 3795, "text": "what I need to verify my account", "intent": "why_verify_identity", "route": "account", "id": "d0016"}
+{"source": "clinc150/validation", "source_row": 2311, "text": "whats the number of pto days i have to my availability", "intent": "pto_balance", "route": "none", "oos_type": "unrelated_domain", "id": "d0017"}
+{"source": "clinc150/validation", "source_row": 3084, "text": "what do geese eat", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0018"}
+{"source": "clinc150/validation", "source_row": 883, "text": "what kind of gas mileage does this car get when going through a city", "intent": "mpg", "route": "none", "oos_type": "unrelated_domain", "id": "d0019"}
+{"source": "banking77/train", "source_row": 974, "text": "Which flat currencies can I use from you?", "intent": "fiat_currency_support", "route": "fees_fx", "id": "d0020"}
+{"source": "banking77/train", "source_row": 7596, "text": "How can I add money to my account from another account I have?", "intent": "transfer_into_account", "route": "payments", "id": "d0021"}
+{"source": "banking77/train", "source_row": 7212, "text": "I thought I can make transfers for free, this is not fair. I bought something online from abroad and there was some weird additional fee that I've never seen before?", "intent": "transfer_fee_charged", "route": "fees_fx", "id": "d0022"}
+{"source": "banking77/train", "source_row": 5356, "text": "If I lost my phone at the hotel, can I still use the app?", "intent": "lost_or_stolen_phone", "route": "account", "id": "d0023"}
+{"source": "banking77/train", "source_row": 73, "text": "My card was supposed to arrive, but hasn't?", "intent": "card_arrival", "route": "cards", "id": "d0024"}
+{"source": "banking77/train", "source_row": 4603, "text": "how do I know where I can get money withdrawn?", "intent": "atm_support", "route": "topup_cash", "id": "d0025"}
+{"source": "banking77/train", "source_row": 7133, "text": "Why is this not letting me exchange crypto? I need help making this transaction go through.", "intent": "beneficiary_not_allowed", "route": "payments", "id": "d0026"}
+{"source": "clinc150/validation", "source_row": 3015, "text": "when was the last time the president visited floridau", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0027"}
+{"source": "clinc150/validation", "source_row": 3053, "text": "is marijuana addictive", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0028"}
+{"source": "banking77/train", "source_row": 7424, "text": "My salary is in GBP. Do I need to configure this somewhere?", "intent": "receiving_money", "route": "payments", "id": "d0029"}
+{"source": "banking77/train", "source_row": 6367, "text": "Duplicate transactions appear on my account", "intent": "transaction_charged_twice", "route": "payments", "id": "d0030"}
+{"source": "banking77/train", "source_row": 5694, "text": "I have not received a refund.", "intent": "Refund_not_showing_up", "route": "payments", "id": "d0031"}
+{"source": "banking77/train", "source_row": 9042, "text": "If someone in a different country sends me money, do I have to pay a fee?", "intent": "exchange_charge", "route": "fees_fx", "id": "d0032"}
+{"source": "banking77/train", "source_row": 7949, "text": "How do I use a cheque to top up?", "intent": "top_up_by_cash_or_cheque", "route": "topup_cash", "id": "d0033"}
+{"source": "banking77/train", "source_row": 9242, "text": "My card is not able to be activated how do I get it to work?", "intent": "activate_my_card", "route": "cards", "id": "d0034"}
+{"source": "banking77/train", "source_row": 1829, "text": "Can I do a SWIFT transfer?", "intent": "top_up_by_bank_transfer_charge", "route": "fees_fx", "id": "d0035"}
+{"source": "banking77/train", "source_row": 8175, "text": "My throwaway virtual card won't work", "intent": "virtual_card_not_working", "route": "cards", "id": "d0036"}
+{"source": "banking77/train", "source_row": 9941, "text": "Do you offer cards for those in other countries?", "intent": "country_support", "route": "account", "id": "d0037"}
+{"source": "banking77/train", "source_row": 8598, "text": "My top-up is not working. Why is that?", "intent": "top_up_failed", "route": "topup_cash", "id": "d0038"}
+{"source": "banking77/train", "source_row": 7826, "text": "I need a second card on this account for my daughter.", "intent": "getting_spare_card", "route": "cards", "id": "d0039"}
+{"source": "clinc150/validation", "source_row": 3089, "text": "where do eggs come from", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0040"}
+{"source": "banking77/train", "source_row": 2475, "text": "There was a limited amount of money available at the time of my transaction.", "intent": "wrong_amount_of_cash_received", "route": "topup_cash", "id": "d0041"}
+{"source": "banking77/train", "source_row": 7837, "text": "Can I have a supplementary card?", "intent": "getting_spare_card", "route": "cards", "id": "d0042"}
+{"source": "banking77/train", "source_row": 4932, "text": "Why was my ATM withdrawal cancelled?", "intent": "declined_cash_withdrawal", "route": "topup_cash", "id": "d0043"}
+{"source": "banking77/train", "source_row": 4210, "text": "Why did I get a different card then requested?", "intent": "visa_or_mastercard", "route": "cards", "id": "d0044"}
+{"source": "banking77/train", "source_row": 1595, "text": "How old do you have to be?", "intent": "age_limit", "route": "account", "id": "d0045"}
+{"source": "banking77/train", "source_row": 474, "text": "I bought something while traveling, and the exchange rate was wrong.", "intent": "card_payment_wrong_exchange_rate", "route": "fees_fx", "id": "d0046"}
+{"source": "banking77/train", "source_row": 1817, "text": "Is there a top up fee for transfer?", "intent": "top_up_by_bank_transfer_charge", "route": "fees_fx", "id": "d0047"}
+{"source": "banking77/train", "source_row": 3473, "text": "I made a check deposit but the cash hasn't arrived in my account yet.", "intent": "balance_not_updated_after_cheque_or_cash_deposit", "route": "topup_cash", "id": "d0048"}
+{"source": "banking77/train", "source_row": 6425, "text": "To many charges on my card how do I go about fixing that?", "intent": "transaction_charged_twice", "route": "payments", "id": "d0049"}
+{"source": "banking77/train", "source_row": 3286, "text": "It appears my top-ups have been canceled.", "intent": "top_up_reverted", "route": "topup_cash", "id": "d0050"}
+{"source": "banking77/train", "source_row": 1904, "text": "Does it cost me to add cash?", "intent": "top_up_by_bank_transfer_charge", "route": "fees_fx", "id": "d0051"}
+{"source": "banking77/train", "source_row": 3982, "text": "I need help proving that this is really me and to verify my identity.", "intent": "unable_to_verify_identity", "route": "account", "id": "d0052"}
+{"source": "banking77/train", "source_row": 8851, "text": "I hope you can help me. Someone has stolen my wallet and now I have noticed that they have been taking money from my account.", "intent": "cash_withdrawal_not_recognised", "route": "topup_cash", "id": "d0053"}
+{"source": "clinc150/validation", "source_row": 1044, "text": "can you check and tell me if my tires have enough air", "intent": "tire_pressure", "route": "none", "oos_type": "unrelated_domain", "id": "d0054"}
+{"source": "banking77/train", "source_row": 7785, "text": "Where is the top-up verification code sent?", "intent": "verify_top_up", "route": "topup_cash", "id": "d0055"}
+{"source": "banking77/train", "source_row": 1604, "text": "Is my daughter eligible to open an account?", "intent": "age_limit", "route": "account", "id": "d0056"}
+{"source": "clinc150/validation", "source_row": 3051, "text": "where does cannabis originate from", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0057"}
+{"source": "banking77/train", "source_row": 9952, "text": "How many countries do you work in?", "intent": "country_support", "route": "account", "id": "d0058"}
+{"source": "banking77/train", "source_row": 7571, "text": "How can you assist me on topping up on bank transfers to my account?", "intent": "transfer_into_account", "route": "payments", "id": "d0059"}
+{"source": "banking77/train", "source_row": 3374, "text": "My balance was not updated with my checque or cash deposit.", "intent": "balance_not_updated_after_cheque_or_cash_deposit", "route": "topup_cash", "id": "d0060"}
+{"source": "banking77/train", "source_row": 8504, "text": "So my top-up failed, could you tell me why?", "intent": "top_up_failed", "route": "topup_cash", "id": "d0061"}
+{"source": "banking77/train", "source_row": 125, "text": "How long until my new card gets here?", "intent": "card_arrival", "route": "cards", "id": "d0062"}
+{"source": "clinc150/validation", "source_row": 3004, "text": "how many onions do i have on hand", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0063"}
+{"source": "banking77/train", "source_row": 6642, "text": "What is the wait time until money reaches my account?", "intent": "transfer_timing", "route": "payments", "id": "d0064"}
+{"source": "banking77/train", "source_row": 3698, "text": "I need to add my new address now that I've moved.", "intent": "edit_personal_details", "route": "account", "id": "d0065"}
+{"source": "banking77/train", "source_row": 8877, "text": "My identity has been stolen. I still have my physical card but there are charges I didn't make on my account. How do I cancel this card or dispute the charges?", "intent": "cash_withdrawal_not_recognised", "route": "topup_cash", "id": "d0066"}
+{"source": "banking77/train", "source_row": 8344, "text": "I'm looking for a machine of yours that will provide me cash from my home country. I went on holiday and don't have any cash on me. Will your machine charge me extra to do this?", "intent": "wrong_exchange_rate_for_cash_withdrawal", "route": "fees_fx", "id": "d0067"}
+{"source": "banking77/train", "source_row": 1154, "text": "Does the app top up automatically?", "intent": "automatic_top_up", "route": "topup_cash", "id": "d0068"}
+{"source": "banking77/train", "source_row": 3958, "text": "How come I can't seem to verify my id?", "intent": "unable_to_verify_identity", "route": "account", "id": "d0069"}
+{"source": "banking77/train", "source_row": 5889, "text": "Hi, is everything in good standing with my card? I am receiving multiple \"decline\" messages.", "intent": "declined_card_payment", "route": "payments", "id": "d0070"}
+{"source": "clinc150/validation", "source_row": 3037, "text": "king of acid", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0071"}
+{"source": "banking77/train", "source_row": 7504, "text": "I couldnt transfer money from my account.", "intent": "failed_transfer", "route": "payments", "id": "d0072"}
+{"source": "banking77/train", "source_row": 5615, "text": "I got a message that my transfer was declined.", "intent": "declined_transfer", "route": "payments", "id": "d0073"}
+{"source": "banking77/train", "source_row": 9614, "text": "My card is due to expire soon.", "intent": "card_about_to_expire", "route": "cards", "id": "d0074"}
+{"source": "banking77/train", "source_row": 4355, "text": "I need multiple cards per day, and they all have to be disposable.", "intent": "disposable_card_limits", "route": "cards", "id": "d0075"}
+{"source": "clinc150/validation", "source_row": 3043, "text": "is it possible to survive in a black hole", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0076"}
+{"source": "banking77/train", "source_row": 1559, "text": "Whats the minimum age to have an account", "intent": "age_limit", "route": "account", "id": "d0077"}
+{"source": "banking77/train", "source_row": 8818, "text": "I believe my card has been compromised as there are funds showing that I did not receive.", "intent": "cash_withdrawal_not_recognised", "route": "topup_cash", "id": "d0078"}
+{"source": "banking77/train", "source_row": 9837, "text": "What forms of ID work for verification?", "intent": "verify_my_identity", "route": "account", "id": "d0079"}
+{"source": "banking77/train", "source_row": 2584, "text": "Why did I have to pay extra because I paid with my card?", "intent": "card_payment_fee_charged", "route": "fees_fx", "id": "d0080"}
+{"source": "banking77/train", "source_row": 3568, "text": "I saw a payment come out of my account for a merchant I don't remember.", "intent": "card_payment_not_recognised", "route": "payments", "id": "d0081"}
+{"source": "clinc150/validation", "source_row": 3013, "text": "is the pnc bank open", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0082"}
+{"source": "banking77/train", "source_row": 8663, "text": "How long do transfers to international banks take? I made one to france a couple of days ago, but it's still not there.", "intent": "balance_not_updated_after_bank_transfer", "route": "payments", "id": "d0083"}
+{"source": "clinc150/validation", "source_row": 3082, "text": "do ducks eat meat, vegetables, or both", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0084"}
+{"source": "banking77/train", "source_row": 2231, "text": "What do I have to do to cancel a transfer?", "intent": "cancel_transfer", "route": "payments", "id": "d0085"}
+{"source": "banking77/train", "source_row": 5453, "text": "I would like to receive a refund for something I bought.", "intent": "request_refund", "route": "payments", "id": "d0086"}
+{"source": "clinc150/validation", "source_row": 986, "text": "put laundry on my chore list", "intent": "todo_list_update", "route": "none", "oos_type": "unrelated_domain", "id": "d0087"}
+{"source": "banking77/train", "source_row": 3489, "text": "Someone might have access to my card!  There are some strange payments showing up on my account.  What do I do?", "intent": "card_payment_not_recognised", "route": "payments", "id": "d0088"}
+{"source": "clinc150/validation", "source_row": 3008, "text": "does our bank have free notary", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0089"}
+{"source": "banking77/train", "source_row": 1115, "text": "are you sending me my card?", "intent": "card_delivery_estimate", "route": "cards", "id": "d0090"}
+{"source": "banking77/train", "source_row": 4252, "text": "What do I do to Top up my card?", "intent": "topping_up_by_card", "route": "topup_cash", "id": "d0091"}
+{"source": "clinc150/validation", "source_row": 2860, "text": "can you give me a chinese meal suggestion", "intent": "meal_suggestion", "route": "none", "oos_type": "unrelated_domain", "id": "d0092"}
+{"source": "banking77/train", "source_row": 2926, "text": "I want to deposit funds, what payments are accepted?", "intent": "supported_cards_and_currencies", "route": "fees_fx", "id": "d0093"}
+{"source": "clinc150/validation", "source_row": 1155, "text": "uber ride available from here to downtown", "intent": "uber", "route": "none", "oos_type": "unrelated_domain", "id": "d0094"}
+{"source": "clinc150/validation", "source_row": 1434, "text": "are you able to switch butter and oil", "intent": "ingredient_substitution", "route": "none", "oos_type": "unrelated_domain", "id": "d0095"}
+{"source": "clinc150/validation", "source_row": 1116, "text": "what is the nutrition information for shrimp scampi", "intent": "nutrition_info", "route": "none", "oos_type": "unrelated_domain", "id": "d0096"}
+{"source": "banking77/train", "source_row": 3271, "text": "Why did you revert my top up?", "intent": "top_up_reverted", "route": "topup_cash", "id": "d0097"}
+{"source": "banking77/train", "source_row": 297, "text": "How is the exchange rate doing?", "intent": "exchange_rate", "route": "fees_fx", "id": "d0098"}
+{"source": "clinc150/validation", "source_row": 3001, "text": "a show on broadway", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0099"}
+{"source": "banking77/train", "source_row": 8887, "text": "Help!  The app says I took out cash but I didn't!", "intent": "cash_withdrawal_not_recognised", "route": "topup_cash", "id": "d0100"}
+{"source": "banking77/train", "source_row": 8754, "text": "Help me find the transfer that I did.", "intent": "balance_not_updated_after_bank_transfer", "route": "payments", "id": "d0101"}
+{"source": "banking77/train", "source_row": 9581, "text": "Please inform me how to get a new card as mine is about to expire.", "intent": "card_about_to_expire", "route": "cards", "id": "d0102"}
+{"source": "banking77/train", "source_row": 9828, "text": "How do I fill out the identity check?", "intent": "verify_my_identity", "route": "account", "id": "d0103"}
+{"source": "banking77/train", "source_row": 622, "text": "When I look at my statement there is an extra fee, that is for what?", "intent": "extra_charge_on_statement", "route": "fees_fx", "id": "d0104"}
+{"source": "banking77/train", "source_row": 493, "text": "My exchange seems to have something wrong with it. I changed over Russian Ruble to UK pounds and it appears I was charged way more than I was supposed to be.", "intent": "card_payment_wrong_exchange_rate", "route": "fees_fx", "id": "d0105"}
+{"source": "banking77/train", "source_row": 9117, "text": "Are there charges for using a bank card to top up", "intent": "top_up_by_card_charge", "route": "fees_fx", "id": "d0106"}
+{"source": "banking77/train", "source_row": 8683, "text": "I made a bank transfer earlier from my UK account.  I don't see it yet, can you check the status?", "intent": "balance_not_updated_after_bank_transfer", "route": "payments", "id": "d0107"}
+{"source": "banking77/train", "source_row": 2772, "text": "What happens when I money transaction doesn't show up on the receiving side?", "intent": "transfer_not_received_by_recipient", "route": "payments", "id": "d0108"}
+{"source": "clinc150/validation", "source_row": 954, "text": "please do a search for entertaining activities for tourists in mexico city", "intent": "travel_suggestion", "route": "none", "oos_type": "unrelated_domain", "id": "d0109"}
+{"source": "banking77/train", "source_row": 9707, "text": "Does my top up and apple pay work together?", "intent": "apple_pay_or_google_pay", "route": "cards", "id": "d0110"}
+{"source": "clinc150/validation", "source_row": 3073, "text": "how does a democracy work", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0111"}
+{"source": "banking77/train", "source_row": 8610, "text": "Hi, I tried to top up my card today and it did not work. I have tried it in the past and it worked just fine but it won't do it anymore. Can you help me out?", "intent": "top_up_failed", "route": "topup_cash", "id": "d0112"}
+{"source": "banking77/train", "source_row": 5647, "text": "The transfer that I was trying to complete was declined. What was the cause?", "intent": "declined_transfer", "route": "payments", "id": "d0113"}
+{"source": "banking77/train", "source_row": 8200, "text": "My disposable virtual card won't work.", "intent": "virtual_card_not_working", "route": "cards", "id": "d0114"}
+{"source": "banking77/train", "source_row": 1794, "text": "I can't get a contactless payment to work.", "intent": "contactless_not_working", "route": "cards", "id": "d0115"}
+{"source": "banking77/train", "source_row": 3626, "text": "I have an odd payment in my statement", "intent": "card_payment_not_recognised", "route": "payments", "id": "d0116"}
+{"source": "banking77/train", "source_row": 5746, "text": "Please update me on whether you have received the funds for the refund of the large purchase I made recently. I have requested this from the merchant days ago but still haven't got anything.", "intent": "Refund_not_showing_up", "route": "payments", "id": "d0117"}
+{"source": "banking77/train", "source_row": 3849, "text": "Why do I have to give you my drivers license", "intent": "why_verify_identity", "route": "account", "id": "d0118"}
+{"source": "banking77/train", "source_row": 3859, "text": "Why do you need to perform identity verification?", "intent": "why_verify_identity", "route": "account", "id": "d0119"}
+{"source": "banking77/train", "source_row": 1548, "text": "How do I report my card as lost or stolen?", "intent": "lost_or_stolen_card", "route": "cards", "id": "d0120"}
+{"source": "banking77/train", "source_row": 3141, "text": "In what places can I use my card?", "intent": "card_acceptance", "route": "cards", "id": "d0121"}
+{"source": "banking77/train", "source_row": 197, "text": "Is there a way to link the card i just got?", "intent": "card_linking", "route": "cards", "id": "d0122"}
+{"source": "banking77/train", "source_row": 2587, "text": "how do i avoid charges in the future", "intent": "card_payment_fee_charged", "route": "fees_fx", "id": "d0123"}
+{"source": "banking77/train", "source_row": 4619, "text": "Which ATMs take the card?", "intent": "atm_support", "route": "topup_cash", "id": "d0124"}
+{"source": "banking77/train", "source_row": 1418, "text": "What currences are available for exchange?", "intent": "exchange_via_app", "route": "fees_fx", "id": "d0125"}
+{"source": "clinc150/validation", "source_row": 2790, "text": "i want your name to be gerry", "intent": "change_ai_name", "route": "none", "oos_type": "unrelated_domain", "id": "d0126"}
+{"source": "banking77/train", "source_row": 9411, "text": "Please help!  There was an extra fee when I got cash.", "intent": "cash_withdrawal_charge", "route": "fees_fx", "id": "d0127"}
+{"source": "clinc150/validation", "source_row": 2356, "text": "tell me how to spell malignant", "intent": "spelling", "route": "none", "oos_type": "unrelated_domain", "id": "d0128"}
+{"source": "banking77/train", "source_row": 3806, "text": "Is it really necessary to verify my Identity?", "intent": "why_verify_identity", "route": "account", "id": "d0129"}
+{"source": "banking77/train", "source_row": 6579, "text": "Where did my deposit for my source of funds come from?", "intent": "verify_source_of_funds", "route": "account", "id": "d0130"}
+{"source": "clinc150/validation", "source_row": 2826, "text": "help me book a car rental in chicago for april 1st to 3rd get me an suv if possible", "intent": "car_rental", "route": "none", "oos_type": "unrelated_domain", "id": "d0131"}
+{"source": "banking77/train", "source_row": 5062, "text": "Why was my cash withdrawal cancelled at the ATM?", "intent": "declined_cash_withdrawal", "route": "topup_cash", "id": "d0132"}
+{"source": "clinc150/validation", "source_row": 3064, "text": "what's the best crypto to buy in 2019", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0133"}
+{"source": "banking77/train", "source_row": 6573, "text": "Show me the source of my money.", "intent": "verify_source_of_funds", "route": "account", "id": "d0134"}
+{"source": "banking77/train", "source_row": 955, "text": "What fiat money can I used in the exchange and holding?", "intent": "fiat_currency_support", "route": "fees_fx", "id": "d0135"}
+{"source": "clinc150/validation", "source_row": 2698, "text": "how much gas do you have will you make it to jackson", "intent": "gas", "route": "none", "oos_type": "unrelated_domain", "id": "d0136"}
+{"source": "clinc150/validation", "source_row": 3094, "text": "you want to know about current time now", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0137"}
+{"source": "clinc150/validation", "source_row": 955, "text": "can you give me some fun suggestions for tourists to check out in las vegas, please", "intent": "travel_suggestion", "route": "none", "oos_type": "unrelated_domain", "id": "d0138"}
+{"source": "banking77/train", "source_row": 3421, "text": "Why is my cash deposit not in my account?", "intent": "balance_not_updated_after_cheque_or_cash_deposit", "route": "topup_cash", "id": "d0139"}
+{"source": "clinc150/validation", "source_row": 3069, "text": "how does cybersecurity work", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0140"}
+{"source": "banking77/train", "source_row": 3492, "text": "A strange card payment, I do not recognize it.", "intent": "card_payment_not_recognised", "route": "payments", "id": "d0141"}
+{"source": "banking77/train", "source_row": 3918, "text": "I'm unable to verify my identity", "intent": "unable_to_verify_identity", "route": "account", "id": "d0142"}
+{"source": "banking77/train", "source_row": 1958, "text": "My top up did not complete.", "intent": "pending_top_up", "route": "topup_cash", "id": "d0143"}
+{"source": "banking77/train", "source_row": 8056, "text": "Are cards delivered to my location?", "intent": "order_physical_card", "route": "cards", "id": "d0144"}
+{"source": "banking77/train", "source_row": 4255, "text": "I want to know how to transfer money with my credit card", "intent": "topping_up_by_card", "route": "topup_cash", "id": "d0145"}
+{"source": "banking77/train", "source_row": 4064, "text": "I have not received my pin yet", "intent": "get_physical_card", "route": "cards", "id": "d0146"}
+{"source": "banking77/train", "source_row": 1542, "text": "Someone took my card without my permission.", "intent": "lost_or_stolen_card", "route": "cards", "id": "d0147"}
+{"source": "banking77/train", "source_row": 7243, "text": "I tried to transfer money to a receiver and they didn't get the right amount. What is going on and who do I contact to help me?", "intent": "transfer_fee_charged", "route": "fees_fx", "id": "d0148"}
+{"source": "banking77/train", "source_row": 8034, "text": "How do you top-up using cash?", "intent": "top_up_by_cash_or_cheque", "route": "topup_cash", "id": "d0149"}
+{"source": "banking77/train", "source_row": 3832, "text": "Why do I need to have my identity verified?", "intent": "why_verify_identity", "route": "account", "id": "d0150"}
+{"source": "banking77/train", "source_row": 1335, "text": "My card no longer works.", "intent": "card_not_working", "route": "cards", "id": "d0151"}
+{"source": "banking77/train", "source_row": 4368, "text": "What is the number of transactions I get with a disposable card?", "intent": "disposable_card_limits", "route": "cards", "id": "d0152"}
+{"source": "banking77/train", "source_row": 5548, "text": "why was a transfer declined", "intent": "declined_transfer", "route": "payments", "id": "d0153"}
+{"source": "banking77/train", "source_row": 6076, "text": "Why is there a pending time on my transfer?", "intent": "pending_transfer", "route": "payments", "id": "d0154"}
+{"source": "banking77/train", "source_row": 4595, "text": "Where can I withdraw money from?", "intent": "atm_support", "route": "topup_cash", "id": "d0155"}
+{"source": "banking77/train", "source_row": 9792, "text": "How do I perform identity checks?", "intent": "verify_my_identity", "route": "account", "id": "d0156"}
+{"source": "banking77/train", "source_row": 4902, "text": "I need to reset my passcode. Where do I go to do that?", "intent": "passcode_forgotten", "route": "account", "id": "d0157"}
+{"source": "banking77/train", "source_row": 1726, "text": "Why is my PIN blocked?", "intent": "pin_blocked", "route": "cards", "id": "d0158"}
+{"source": "banking77/train", "source_row": 5474, "text": "I don't want to buy this car anymore, can I cancel the transaction and get a quick refund back?", "intent": "request_refund", "route": "payments", "id": "d0159"}
+{"source": "banking77/train", "source_row": 1163, "text": "Is there an auto top up option?", "intent": "automatic_top_up", "route": "topup_cash", "id": "d0160"}
+{"source": "banking77/train", "source_row": 9738, "text": "What should I do to top up using my Apple Watch?", "intent": "apple_pay_or_google_pay", "route": "cards", "id": "d0161"}
+{"source": "banking77/train", "source_row": 3671, "text": "I need to change details about my personal account.", "intent": "edit_personal_details", "route": "account", "id": "d0162"}
+{"source": "banking77/train", "source_row": 1389, "text": "How do I exchange currencies using this app?", "intent": "exchange_via_app", "route": "fees_fx", "id": "d0163"}
+{"source": "banking77/train", "source_row": 5405, "text": "Please could you give me a refund", "intent": "request_refund", "route": "payments", "id": "d0164"}
+{"source": "banking77/train", "source_row": 2043, "text": "top up not completed", "intent": "pending_top_up", "route": "topup_cash", "id": "d0165"}
+{"source": "banking77/train", "source_row": 9435, "text": "I was under the impression ATM cash withdrawals were free. Why was I suddenly charged for my most recent ATM transaction?", "intent": "cash_withdrawal_charge", "route": "fees_fx", "id": "d0166"}
+{"source": "banking77/train", "source_row": 5269, "text": "What do I do if my phone was stolen?", "intent": "lost_or_stolen_phone", "route": "account", "id": "d0167"}
+{"source": "banking77/train", "source_row": 9813, "text": "What are the steps for identity checks?", "intent": "verify_my_identity", "route": "account", "id": "d0168"}
+{"source": "banking77/train", "source_row": 9996, "text": "I live in the US and I would like to get a card. How do I go about getting one?", "intent": "country_support", "route": "account", "id": "d0169"}
+{"source": "banking77/train", "source_row": 3873, "text": "Can we skip verifying?", "intent": "why_verify_identity", "route": "account", "id": "d0170"}
+{"source": "banking77/train", "source_row": 6674, "text": "I transferred money from the US, How long does it take?", "intent": "transfer_timing", "route": "payments", "id": "d0171"}
+{"source": "banking77/train", "source_row": 829, "text": "How long will a cash withdrawal be pending?", "intent": "pending_cash_withdrawal", "route": "topup_cash", "id": "d0172"}
+{"source": "banking77/train", "source_row": 2228, "text": "I need to cancel my recent transfer. I made a mistake. Please help quickly before the transfer goes through.", "intent": "cancel_transfer", "route": "payments", "id": "d0173"}
+{"source": "banking77/train", "source_row": 4694, "text": "In my app, a direct debit payment that I didn't do shows up.", "intent": "direct_debit_payment_not_recognised", "route": "payments", "id": "d0174"}
+{"source": "banking77/train", "source_row": 7410, "text": "Am I allowed to use different currencies?", "intent": "receiving_money", "route": "payments", "id": "d0175"}
+{"source": "banking77/train", "source_row": 7820, "text": "How many physical cards am I allowed to have?", "intent": "getting_spare_card", "route": "cards", "id": "d0176"}
+{"source": "banking77/train", "source_row": 9185, "text": "Can someone assist me with activating my card?", "intent": "activate_my_card", "route": "cards", "id": "d0177"}
+{"source": "banking77/train", "source_row": 4505, "text": "think someone is using my card with permission", "intent": "compromised_card", "route": "cards", "id": "d0178"}
+{"source": "banking77/train", "source_row": 1452, "text": "What different currencies can I get?", "intent": "exchange_via_app", "route": "fees_fx", "id": "d0179"}
+{"source": "clinc150/validation", "source_row": 2323, "text": "i am in downtown austin where is the nearest airport", "intent": "directions", "route": "none", "oos_type": "unrelated_domain", "id": "d0180"}
+{"source": "banking77/train", "source_row": 4609, "text": "Are there any ATM's near me that accept this card?", "intent": "atm_support", "route": "topup_cash", "id": "d0181"}
+{"source": "banking77/train", "source_row": 2068, "text": "When will my top up go through?", "intent": "pending_top_up", "route": "topup_cash", "id": "d0182"}
+{"source": "banking77/train", "source_row": 9810, "text": "I'm not sure what I need to verify my identity.", "intent": "verify_my_identity", "route": "account", "id": "d0183"}
+{"source": "banking77/train", "source_row": 9085, "text": "Do I get charged for a top up from a European bank?", "intent": "top_up_by_card_charge", "route": "fees_fx", "id": "d0184"}
+{"source": "banking77/train", "source_row": 3109, "text": "Where do I pay with my debit or credit card?", "intent": "card_acceptance", "route": "cards", "id": "d0185"}
+{"source": "banking77/train", "source_row": 3468, "text": "I haven't received the money from the check I deposited.", "intent": "balance_not_updated_after_cheque_or_cash_deposit", "route": "topup_cash", "id": "d0186"}
+{"source": "banking77/train", "source_row": 1015, "text": "How long is the delivery time to the US?", "intent": "card_delivery_estimate", "route": "cards", "id": "d0187"}
+{"source": "clinc150/validation", "source_row": 1330, "text": "please roll this 8 sided dice", "intent": "roll_dice", "route": "none", "oos_type": "unrelated_domain", "id": "d0188"}
+{"source": "banking77/train", "source_row": 5460, "text": "I would like to cancel my purchase.", "intent": "request_refund", "route": "payments", "id": "d0189"}
+{"source": "banking77/train", "source_row": 51, "text": "Is there a way I can get my card expedited?", "intent": "card_arrival", "route": "cards", "id": "d0190"}
+{"source": "banking77/train", "source_row": 1571, "text": "What is the process for setting up and account for my child?", "intent": "age_limit", "route": "account", "id": "d0191"}
+{"source": "banking77/train", "source_row": 6853, "text": "Explain why a card payment would be cancelled?", "intent": "reverted_card_payment?", "route": "payments", "id": "d0192"}
+{"source": "banking77/train", "source_row": 6236, "text": "The service here is horrible, I want to delete my account.", "intent": "terminate_account", "route": "account", "id": "d0193"}
+{"source": "clinc150/validation", "source_row": 3025, "text": "how can i root an android phone", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0194"}
+{"source": "banking77/train", "source_row": 6865, "text": "Why would a merchant revert a card payment?", "intent": "reverted_card_payment?", "route": "payments", "id": "d0195"}
+{"source": "banking77/train", "source_row": 9995, "text": "What countries do your accounts support?", "intent": "country_support", "route": "account", "id": "d0196"}
+{"source": "clinc150/validation", "source_row": 3058, "text": "how do i get better at go", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0197"}
+{"source": "clinc150/validation", "source_row": 792, "text": "look up the status of my time off request", "intent": "pto_request_status", "route": "none", "oos_type": "unrelated_domain", "id": "d0198"}
+{"source": "banking77/train", "source_row": 7082, "text": "This is frustrating, I'm at work and my transfers are not going through. I keep getting an error message, I do not have time for this.", "intent": "beneficiary_not_allowed", "route": "payments", "id": "d0199"}
+{"source": "banking77/train", "source_row": 5064, "text": "Why am I unable to withdrawal cash?", "intent": "declined_cash_withdrawal", "route": "topup_cash", "id": "d0200"}
+{"source": "banking77/train", "source_row": 4439, "text": "Are there any places that I can't use the disposable cards at?", "intent": "disposable_card_limits", "route": "cards", "id": "d0201"}
+{"source": "banking77/train", "source_row": 9148, "text": "Where can i top my card for free?", "intent": "top_up_by_card_charge", "route": "fees_fx", "id": "d0202"}
+{"source": "banking77/train", "source_row": 8561, "text": "My top-up does not seem to have worked, what  went wrong?", "intent": "top_up_failed", "route": "topup_cash", "id": "d0203"}
+{"source": "clinc150/validation", "source_row": 3006, "text": "show me recent activity in my backyard", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0204"}
+{"source": "banking77/train", "source_row": 3729, "text": "Talk me through modifying my details.", "intent": "edit_personal_details", "route": "account", "id": "d0205"}
+{"source": "clinc150/validation", "source_row": 527, "text": "i would like to try and confirm that i have a reservation at longhorn for justin", "intent": "confirm_reservation", "route": "none", "oos_type": "unrelated_domain", "id": "d0206"}
+{"source": "banking77/train", "source_row": 8267, "text": "Is it possible to use an ATM when I am not in the country and make a withdraw with out extra fees?", "intent": "wrong_exchange_rate_for_cash_withdrawal", "route": "fees_fx", "id": "d0207"}
+{"source": "banking77/train", "source_row": 606, "text": "I just checked my statement and saw a $1 charge, why is it there?", "intent": "extra_charge_on_statement", "route": "fees_fx", "id": "d0208"}
+{"source": "banking77/train", "source_row": 9177, "text": "How much does top up fees cost?", "intent": "top_up_by_card_charge", "route": "fees_fx", "id": "d0209"}
+{"source": "banking77/train", "source_row": 8775, "text": "I made a bank transfer and the balance hasn't updated yet.", "intent": "balance_not_updated_after_bank_transfer", "route": "payments", "id": "d0210"}
+{"source": "banking77/train", "source_row": 3438, "text": "I deposited cash this morning, but it is not yet available.", "intent": "balance_not_updated_after_cheque_or_cash_deposit", "route": "topup_cash", "id": "d0211"}
+{"source": "clinc150/validation", "source_row": 1058, "text": "what is the air pressure of my car tires", "intent": "tire_pressure", "route": "none", "oos_type": "unrelated_domain", "id": "d0212"}
+{"source": "banking77/train", "source_row": 2687, "text": "Is there an allowance on cards?", "intent": "card_payment_fee_charged", "route": "fees_fx", "id": "d0213"}
+{"source": "clinc150/validation", "source_row": 13, "text": "tell me how to say hello in chile", "intent": "translate", "route": "none", "oos_type": "unrelated_domain", "id": "d0214"}
+{"source": "banking77/train", "source_row": 1527, "text": "My card was stolen. What do I need to do?", "intent": "lost_or_stolen_card", "route": "cards", "id": "d0215"}
+{"source": "banking77/train", "source_row": 9511, "text": "I noticed a different charge while I was taking my money out.", "intent": "cash_withdrawal_charge", "route": "fees_fx", "id": "d0216"}
+{"source": "banking77/train", "source_row": 6374, "text": "Hi, I was at a restaurant later the week and when I went to look at my account I noticed that I got charged twice. I would like to get my money back from one of those transactions.", "intent": "transaction_charged_twice", "route": "payments", "id": "d0217"}
+{"source": "banking77/train", "source_row": 5282, "text": "I don't have the device I used to log onto the platform so I can't access it.", "intent": "lost_or_stolen_phone", "route": "account", "id": "d0218"}
+{"source": "banking77/train", "source_row": 3089, "text": "what is a virtual and how do i get one", "intent": "getting_virtual_card", "route": "cards", "id": "d0219"}
+{"source": "clinc150/validation", "source_row": 1812, "text": "are you one of my employees", "intent": "who_do_you_work_for", "route": "none", "oos_type": "unrelated_domain", "id": "d0220"}
+{"source": "banking77/train", "source_row": 4067, "text": "I haven't received my PIN yet. Do I need to get it from you?", "intent": "get_physical_card", "route": "cards", "id": "d0221"}
+{"source": "clinc150/validation", "source_row": 1108, "text": "is chocolate bad for you or good for you", "intent": "nutrition_info", "route": "none", "oos_type": "unrelated_domain", "id": "d0222"}
+{"source": "banking77/train", "source_row": 8202, "text": "Why is my disposable card not working?", "intent": "virtual_card_not_working", "route": "cards", "id": "d0223"}
+{"source": "banking77/train", "source_row": 2953, "text": "Will you accept my credit card?", "intent": "supported_cards_and_currencies", "route": "fees_fx", "id": "d0224"}
+{"source": "banking77/train", "source_row": 1643, "text": "Do you have to be 18 to make an account?", "intent": "age_limit", "route": "account", "id": "d0225"}
+{"source": "banking77/train", "source_row": 8994, "text": "what is the cost for exchanging currencies?", "intent": "exchange_charge", "route": "fees_fx", "id": "d0226"}
+{"source": "banking77/train", "source_row": 7577, "text": "I can't figure out how to transfer money into my account.", "intent": "transfer_into_account", "route": "payments", "id": "d0227"}
+{"source": "clinc150/validation", "source_row": 1285, "text": "sync with my phone", "intent": "sync_device", "route": "none", "oos_type": "unrelated_domain", "id": "d0228"}
+{"source": "banking77/train", "source_row": 9887, "text": "Which countries does your service work in?", "intent": "country_support", "route": "account", "id": "d0229"}
+{"source": "banking77/train", "source_row": 9667, "text": "In regards to top-ups, can I do them via Google Pay?", "intent": "apple_pay_or_google_pay", "route": "cards", "id": "d0230"}
+{"source": "banking77/train", "source_row": 1413, "text": "Can I use this app to exchange currencies?", "intent": "exchange_via_app", "route": "fees_fx", "id": "d0231"}
+{"source": "banking77/train", "source_row": 3802, "text": "Why do I need to verify my account?", "intent": "why_verify_identity", "route": "account", "id": "d0232"}
+{"source": "banking77/train", "source_row": 7883, "text": "I would like to get additional physical cards at this time", "intent": "getting_spare_card", "route": "cards", "id": "d0233"}
+{"source": "banking77/train", "source_row": 3193, "text": "What happened to my top-up? I think it was cancelled.", "intent": "top_up_reverted", "route": "topup_cash", "id": "d0234"}
+{"source": "banking77/train", "source_row": 3742, "text": "How do I edit my personal details?", "intent": "edit_personal_details", "route": "account", "id": "d0235"}
+{"source": "clinc150/validation", "source_row": 3086, "text": "are over the ear headphones better than in ear headphones", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0236"}
+{"source": "clinc150/validation", "source_row": 3095, "text": "what does it mean to have equality", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0237"}
+{"source": "banking77/train", "source_row": 5762, "text": "Please, I need your help as to whether or not you have money for a large refunded purchase I made. I requested it some time ago from the seller, but nothing is showing up.", "intent": "Refund_not_showing_up", "route": "payments", "id": "d0238"}
+{"source": "clinc150/validation", "source_row": 3097, "text": "can you tell me some fake news", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0239"}
+{"source": "banking77/train", "source_row": 4053, "text": "How do I locate my PIN now that I have my card?", "intent": "get_physical_card", "route": "cards", "id": "d0240"}
+{"source": "banking77/train", "source_row": 7721, "text": "Is there a reason why top-up needs verifying?", "intent": "verify_top_up", "route": "topup_cash", "id": "d0241"}
+{"source": "banking77/train", "source_row": 5806, "text": "Why isn't my refund showing in my statement?", "intent": "Refund_not_showing_up", "route": "payments", "id": "d0242"}
+{"source": "banking77/train", "source_row": 598, "text": "I checked my account today and saw that I was charged an extra pound that I did not spend.", "intent": "extra_charge_on_statement", "route": "fees_fx", "id": "d0243"}
+{"source": "clinc150/validation", "source_row": 2038, "text": "read me my meeting schedule", "intent": "meeting_schedule", "route": "none", "oos_type": "unrelated_domain", "id": "d0244"}
+{"source": "banking77/train", "source_row": 7446, "text": "I was unable to transfer money from my account.", "intent": "failed_transfer", "route": "payments", "id": "d0245"}
+{"source": "banking77/train", "source_row": 4930, "text": "Why was my withdrawal declined", "intent": "declined_cash_withdrawal", "route": "topup_cash", "id": "d0246"}
+{"source": "banking77/train", "source_row": 328, "text": "from where are coming your exchange rates?", "intent": "exchange_rate", "route": "fees_fx", "id": "d0247"}
+{"source": "banking77/train", "source_row": 1330, "text": "My card stopped working after multiple transactions. Why?", "intent": "card_not_working", "route": "cards", "id": "d0248"}
+{"source": "banking77/train", "source_row": 958, "text": "What country's money can I hold currency in?", "intent": "fiat_currency_support", "route": "fees_fx", "id": "d0249"}
+{"source": "banking77/train", "source_row": 6041, "text": "It seems like a transfer is pending.", "intent": "pending_transfer", "route": "payments", "id": "d0250"}
+{"source": "banking77/train", "source_row": 4313, "text": "What's the process for topping up my card?", "intent": "topping_up_by_card", "route": "topup_cash", "id": "d0251"}
+{"source": "banking77/train", "source_row": 7373, "text": "Can my friend send me money?", "intent": "receiving_money", "route": "payments", "id": "d0252"}
+{"source": "clinc150/validation", "source_row": 1232, "text": "how many vacation and sick days have i taken", "intent": "pto_used", "route": "none", "oos_type": "unrelated_domain", "id": "d0253"}
+{"source": "banking77/train", "source_row": 8087, "text": "What does the bank charge for lost or stolen card replacements?", "intent": "order_physical_card", "route": "cards", "id": "d0254"}
+{"source": "clinc150/validation", "source_row": 3093, "text": "what is the cheapest electric guitar", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0255"}
+{"source": "banking77/train", "source_row": 5012, "text": "my card was frozen due to putting in the wrong pin too much.  how many tries do i have", "intent": "declined_cash_withdrawal", "route": "topup_cash", "id": "d0256"}
+{"source": "banking77/train", "source_row": 2456, "text": "I got less cash than what I specified for through the ATM.", "intent": "wrong_amount_of_cash_received", "route": "topup_cash", "id": "d0257"}
+{"source": "clinc150/validation", "source_row": 3023, "text": "what new reality shows are there for 2019", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0258"}
+{"source": "banking77/train", "source_row": 6337, "text": "Why am I being charged for the same thing twice?", "intent": "transaction_charged_twice", "route": "payments", "id": "d0259"}
+{"source": "banking77/train", "source_row": 9369, "text": "So, I was just charged for my recent ATM withdrawal and any withdrawal prior to this has been free. What is the issue here?", "intent": "cash_withdrawal_charge", "route": "fees_fx", "id": "d0260"}
+{"source": "banking77/train", "source_row": 5132, "text": "What is the longest that a payment will show pending?  There is one showing that has been sitting there a few days.", "intent": "pending_card_payment", "route": "payments", "id": "d0261"}
+{"source": "banking77/train", "source_row": 7980, "text": "Why can't I top up by cheque?", "intent": "top_up_by_cash_or_cheque", "route": "topup_cash", "id": "d0262"}
+{"source": "clinc150/validation", "source_row": 3070, "text": "how many countries in the world are democracies", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0263"}
+{"source": "banking77/train", "source_row": 3909, "text": "Unsure how to provide my identity.", "intent": "unable_to_verify_identity", "route": "account", "id": "d0264"}
+{"source": "banking77/train", "source_row": 4816, "text": "I am unable to access my app due to forgetting my passcode.", "intent": "passcode_forgotten", "route": "account", "id": "d0265"}
+{"source": "clinc150/validation", "source_row": 2008, "text": "when was the last time my car was serviced", "intent": "last_maintenance", "route": "none", "oos_type": "unrelated_domain", "id": "d0266"}
+{"source": "clinc150/validation", "source_row": 433, "text": "which kinds of info are you familiar with", "intent": "what_can_i_ask_you", "route": "none", "oos_type": "unrelated_domain", "id": "d0267"}
+{"source": "banking77/train", "source_row": 5982, "text": "I had a problem with my card payment, can you help?", "intent": "declined_card_payment", "route": "payments", "id": "d0268"}
+{"source": "banking77/train", "source_row": 9545, "text": "How do I know when my card will expire?", "intent": "card_about_to_expire", "route": "cards", "id": "d0269"}
+{"source": "banking77/train", "source_row": 2761, "text": "Still waiting for transfer to be completed.", "intent": "transfer_not_received_by_recipient", "route": "payments", "id": "d0270"}
+{"source": "banking77/train", "source_row": 1194, "text": "What's the limit for auto top-up?", "intent": "automatic_top_up", "route": "topup_cash", "id": "d0271"}
+{"source": "banking77/train", "source_row": 5903, "text": "Why won't you accept my payment? I keep trying with this card and it's not working.", "intent": "declined_card_payment", "route": "payments", "id": "d0272"}
+{"source": "banking77/train", "source_row": 1599, "text": "What are the age requirements for service?", "intent": "age_limit", "route": "account", "id": "d0273"}
+{"source": "banking77/train", "source_row": 9046, "text": "Would you be able to offer me a discount, since I need to exchange currencies frequently?", "intent": "exchange_charge", "route": "fees_fx", "id": "d0274"}
+{"source": "banking77/train", "source_row": 910, "text": "Are all European currencies available for holding and exchange?", "intent": "fiat_currency_support", "route": "fees_fx", "id": "d0275"}
+{"source": "clinc150/validation", "source_row": 3034, "text": "please inform me on bad habits and overcoming them", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0276"}
+{"source": "banking77/train", "source_row": 1063, "text": "How long will it take to get to the US?", "intent": "card_delivery_estimate", "route": "cards", "id": "d0277"}
+{"source": "banking77/train", "source_row": 8252, "text": "Using international ATMs messes up the exchange rate.", "intent": "wrong_exchange_rate_for_cash_withdrawal", "route": "fees_fx", "id": "d0278"}
+{"source": "banking77/train", "source_row": 6816, "text": "What does it mean if my payment was reverted?", "intent": "reverted_card_payment?", "route": "payments", "id": "d0279"}
+{"source": "banking77/train", "source_row": 1289, "text": "My physical card is not working", "intent": "card_not_working", "route": "cards", "id": "d0280"}
+{"source": "banking77/train", "source_row": 2116, "text": "I stupidly initiated a rent payment from the wrong account yesterday. It can't be paid from that account, but it really needs to get paid on time. Am I able to move the payment to the right account?", "intent": "cancel_transfer", "route": "payments", "id": "d0281"}
+{"source": "clinc150/validation", "source_row": 1216, "text": "tell me carry-on info for united", "intent": "carry_on", "route": "none", "oos_type": "unrelated_domain", "id": "d0282"}
+{"source": "banking77/train", "source_row": 8374, "text": "What are the disposable cards for?", "intent": "get_disposable_virtual_card", "route": "cards", "id": "d0283"}
+{"source": "banking77/train", "source_row": 786, "text": "How long does it take for cash withdrawals to hit my account?", "intent": "pending_cash_withdrawal", "route": "topup_cash", "id": "d0284"}
+{"source": "banking77/train", "source_row": 7772, "text": "How are top-ups verified?", "intent": "verify_top_up", "route": "topup_cash", "id": "d0285"}
+{"source": "banking77/train", "source_row": 1796, "text": "Help me to set up contactless payments.", "intent": "contactless_not_working", "route": "cards", "id": "d0286"}
+{"source": "banking77/train", "source_row": 1181, "text": "What is the maximum for auto top-up?", "intent": "automatic_top_up", "route": "topup_cash", "id": "d0287"}
+{"source": "banking77/train", "source_row": 5847, "text": "The card payment I attempted to make failed.", "intent": "declined_card_payment", "route": "payments", "id": "d0288"}
+{"source": "clinc150/validation", "source_row": 3032, "text": "is flu contagious", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0289"}
+{"source": "banking77/train", "source_row": 5198, "text": "Why didn't my payment process", "intent": "pending_card_payment", "route": "payments", "id": "d0290"}
+{"source": "banking77/train", "source_row": 1999, "text": "How long after a failed topup will funds refurn to account", "intent": "pending_top_up", "route": "topup_cash", "id": "d0291"}
+{"source": "clinc150/validation", "source_row": 3038, "text": "suo2", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0292"}
+{"source": "banking77/train", "source_row": 5265, "text": "I lost my phone! Will my card still work?", "intent": "lost_or_stolen_phone", "route": "account", "id": "d0293"}
+{"source": "banking77/train", "source_row": 2691, "text": "Do you have charges now when you pay with a card?", "intent": "card_payment_fee_charged", "route": "fees_fx", "id": "d0294"}
+{"source": "banking77/train", "source_row": 6563, "text": "How do I see my source of funds?", "intent": "verify_source_of_funds", "route": "account", "id": "d0295"}
+{"source": "banking77/train", "source_row": 485, "text": "Was I charged more than I should of been for a currency exchange?", "intent": "card_payment_wrong_exchange_rate", "route": "fees_fx", "id": "d0296"}
+{"source": "banking77/train", "source_row": 6230, "text": "Is it possible to delete the account?", "intent": "terminate_account", "route": "account", "id": "d0297"}
+{"source": "clinc150/validation", "source_row": 3027, "text": "are androids expensive", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0298"}
+{"source": "banking77/train", "source_row": 1834, "text": "Do you accept SWIFT transfers?", "intent": "top_up_by_bank_transfer_charge", "route": "fees_fx", "id": "d0299"}
+{"source": "clinc150/validation", "source_row": 3063, "text": "what cryptocurrency gained the most in 2018", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0300"}
+{"source": "banking77/train", "source_row": 6592, "text": "What is the source of the money in my account?", "intent": "verify_source_of_funds", "route": "account", "id": "d0301"}
+{"source": "banking77/train", "source_row": 4755, "text": "Purchases I did not make are appearing in my bank statement?", "intent": "direct_debit_payment_not_recognised", "route": "payments", "id": "d0302"}
+{"source": "clinc150/validation", "source_row": 1499, "text": "is cleaning the garage on my to do list", "intent": "todo_list", "route": "none", "oos_type": "unrelated_domain", "id": "d0303"}
+{"source": "banking77/train", "source_row": 1661, "text": "Is my child too young to sign up?", "intent": "age_limit", "route": "account", "id": "d0304"}
+{"source": "banking77/train", "source_row": 7327, "text": "I just recently got a new beach condo in Bora Bora, and to furnish it I used this account a lot from overseas. It's upsetting, being a long-time customer of yours, that I saw extra fees on my account from my currency transfer. Is this what I should expect from you in the future?", "intent": "transfer_fee_charged", "route": "fees_fx", "id": "d0305"}
+{"source": "banking77/train", "source_row": 2120, "text": "I did a transaction to a wrong account!", "intent": "cancel_transfer", "route": "payments", "id": "d0306"}
+{"source": "banking77/train", "source_row": 8217, "text": "Hello, in these holidays i have been overcharged on the amount i have withdrawn on one of your ATMs. I did not had any clue about the horrible charges otherwise i would not have withdrawn.", "intent": "wrong_exchange_rate_for_cash_withdrawal", "route": "fees_fx", "id": "d0307"}
+{"source": "banking77/train", "source_row": 529, "text": "There's an error with the rate that is charged.", "intent": "card_payment_wrong_exchange_rate", "route": "fees_fx", "id": "d0308"}
+{"source": "clinc150/validation", "source_row": 2260, "text": "if i plan on travelling to this country, do i need a visa", "intent": "international_visa", "route": "none", "oos_type": "unrelated_domain", "id": "d0309"}
+{"source": "clinc150/validation", "source_row": 3077, "text": "what dog breed sold the most in 2018", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0310"}
+{"source": "banking77/train", "source_row": 2239, "text": "Would I be able to top up as much as I can?", "intent": "top_up_limits", "route": "topup_cash", "id": "d0311"}
+{"source": "banking77/train", "source_row": 9477, "text": "Why did I get a fee from the ATM?", "intent": "cash_withdrawal_charge", "route": "fees_fx", "id": "d0312"}
+{"source": "banking77/train", "source_row": 5255, "text": "I think I lost my phone.  Is there a way to prevent anyone from getting into my account on it?", "intent": "lost_or_stolen_phone", "route": "account", "id": "d0313"}
+{"source": "clinc150/validation", "source_row": 3022, "text": "am kind of busy now", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0314"}
+{"source": "clinc150/validation", "source_row": 3017, "text": "how do i compute the median of a set of numbers", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0315"}
+{"source": "banking77/train", "source_row": 336, "text": "Please explain your exchange rate policy.", "intent": "exchange_rate", "route": "fees_fx", "id": "d0316"}
+{"source": "banking77/train", "source_row": 9932, "text": "How do I sign up for a card if I'm in America?", "intent": "country_support", "route": "account", "id": "d0317"}
+{"source": "banking77/train", "source_row": 6215, "text": "How do I close my account, since I'm dissatisfied?", "intent": "terminate_account", "route": "account", "id": "d0318"}
+{"source": "banking77/train", "source_row": 3276, "text": "What's the deal? Money has just disappeared out of my account. I thought you offered crypto top up and it doesn't seem to working.", "intent": "top_up_reverted", "route": "topup_cash", "id": "d0319"}
+{"source": "banking77/train", "source_row": 2568, "text": "i have used my card online before and wasn't charged, why am i charged now", "intent": "card_payment_fee_charged", "route": "fees_fx", "id": "d0320"}
+{"source": "banking77/train", "source_row": 7037, "text": "Are there restrictions to transfers to certain accounts?", "intent": "beneficiary_not_allowed", "route": "payments", "id": "d0321"}
+{"source": "banking77/train", "source_row": 9838, "text": "What are the steps of verifying an identity?", "intent": "verify_my_identity", "route": "account", "id": "d0322"}
+{"source": "banking77/train", "source_row": 6197, "text": "I want to close my account & I will never do business with you again.", "intent": "terminate_account", "route": "account", "id": "d0323"}
+{"source": "clinc150/validation", "source_row": 1473, "text": "please set me an alarm", "intent": "alarm", "route": "none", "oos_type": "unrelated_domain", "id": "d0324"}
+{"source": "banking77/train", "source_row": 6749, "text": "Why has my payment been reversed?", "intent": "reverted_card_payment?", "route": "payments", "id": "d0325"}
+{"source": "banking77/train", "source_row": 2855, "text": "I just sent money but the person I sent it to doesn't see it. What happened?", "intent": "transfer_not_received_by_recipient", "route": "payments", "id": "d0326"}
+{"source": "banking77/train", "source_row": 8570, "text": "I am having a huge problem with my card being declined and it's really important that I top-up today.  Would you please look into this further and let me know how I can get this fixed?", "intent": "top_up_failed", "route": "topup_cash", "id": "d0327"}
+{"source": "banking77/train", "source_row": 4796, "text": "I just found a payment from a while back in my account that I didn't make.  Can I still dispute it even though it was a couple of months ago?", "intent": "direct_debit_payment_not_recognised", "route": "payments", "id": "d0328"}
+{"source": "clinc150/validation", "source_row": 2853, "text": "teach me how to jump start my car", "intent": "jump_start", "route": "none", "oos_type": "unrelated_domain", "id": "d0329"}
+{"source": "banking77/train", "source_row": 8189, "text": "I cannot get my disposable virtual card to work", "intent": "virtual_card_not_working", "route": "cards", "id": "d0330"}
+{"source": "banking77/train", "source_row": 2805, "text": "I sent money to my family last Friday but they don't have it.", "intent": "transfer_not_received_by_recipient", "route": "payments", "id": "d0331"}
+{"source": "banking77/train", "source_row": 5107, "text": "Why are the things I bought earlier today still showing as pending?", "intent": "pending_card_payment", "route": "payments", "id": "d0332"}
+{"source": "banking77/train", "source_row": 4572, "text": "Is there a way to find an ATM around me?", "intent": "atm_support", "route": "topup_cash", "id": "d0333"}
+{"source": "banking77/train", "source_row": 1440, "text": "How to I switch my money for the money used in another country?", "intent": "exchange_via_app", "route": "fees_fx", "id": "d0334"}
+{"source": "banking77/train", "source_row": 3976, "text": "I can't verify my ID. Why?", "intent": "unable_to_verify_identity", "route": "account", "id": "d0335"}
+{"source": "banking77/train", "source_row": 4575, "text": "What cash stations take this card?", "intent": "atm_support", "route": "topup_cash", "id": "d0336"}
+{"source": "banking77/train", "source_row": 3933, "text": "Why am I unable to verify my id?", "intent": "unable_to_verify_identity", "route": "account", "id": "d0337"}
+{"source": "banking77/train", "source_row": 329, "text": "How do you calculate exchange rates?", "intent": "exchange_rate", "route": "fees_fx", "id": "d0338"}
+{"source": "banking77/train", "source_row": 7583, "text": "How do I top up?", "intent": "transfer_into_account", "route": "payments", "id": "d0339"}
+{"source": "banking77/train", "source_row": 3717, "text": "I need to modify my details.", "intent": "edit_personal_details", "route": "account", "id": "d0340"}
+{"source": "banking77/train", "source_row": 1754, "text": "I have exceeded all my PIN tries", "intent": "pin_blocked", "route": "cards", "id": "d0341"}
+{"source": "clinc150/validation", "source_row": 3011, "text": "are any earning reports due", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0342"}
+{"source": "clinc150/validation", "source_row": 3014, "text": "where does the power steering fluid go", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0343"}
+{"source": "banking77/train", "source_row": 8230, "text": "I think the exchange rate was incorrect.", "intent": "wrong_exchange_rate_for_cash_withdrawal", "route": "fees_fx", "id": "d0344"}
+{"source": "banking77/train", "source_row": 7544, "text": "What are the reasons that my mortgage payment won't go through? I'm getting an error and don't know how to correct to get this transfer to go through.", "intent": "failed_transfer", "route": "payments", "id": "d0345"}
+{"source": "banking77/train", "source_row": 4276, "text": "The money disappeared after I topped up my account.", "intent": "topping_up_by_card", "route": "topup_cash", "id": "d0346"}
+{"source": "banking77/train", "source_row": 7976, "text": "I need a hand here, I need to top up cash.", "intent": "top_up_by_cash_or_cheque", "route": "topup_cash", "id": "d0347"}
+{"source": "banking77/train", "source_row": 266, "text": "Where do I go to get my new card linked?", "intent": "card_linking", "route": "cards", "id": "d0348"}
+{"source": "banking77/train", "source_row": 6112, "text": "When will my transfer move out of pending stage?", "intent": "pending_transfer", "route": "payments", "id": "d0349"}
+{"source": "banking77/train", "source_row": 234, "text": "Can I reactivate my card? I reported it lost and found it this morning in my jacket.", "intent": "card_linking", "route": "cards", "id": "d0350"}
+{"source": "banking77/train", "source_row": 1915, "text": "How much would I be charged for a transfer?", "intent": "top_up_by_bank_transfer_charge", "route": "fees_fx", "id": "d0351"}
+{"source": "banking77/train", "source_row": 6567, "text": "where can i see money source?", "intent": "verify_source_of_funds", "route": "account", "id": "d0352"}
+{"source": "clinc150/validation", "source_row": 2160, "text": "what's is the current weather forecast", "intent": "weather", "route": "none", "oos_type": "unrelated_domain", "id": "d0353"}
+{"source": "banking77/train", "source_row": 1023, "text": "Can I specify a day for my card to be delivered?", "intent": "card_delivery_estimate", "route": "cards", "id": "d0354"}
+{"source": "banking77/train", "source_row": 6550, "text": "Is there a way to see my money's source?", "intent": "verify_source_of_funds", "route": "account", "id": "d0355"}
+{"source": "banking77/train", "source_row": 4041, "text": "How is the PIN delivered?", "intent": "get_physical_card", "route": "cards", "id": "d0356"}
+{"source": "banking77/train", "source_row": 6991, "text": "Your card pin can be changed at any Visa or MasterCard ATM with Pin services, excluding countries such as Belgium, Luxembourg, Austria, Germany, Spain, and France.", "intent": "change_pin", "route": "cards", "id": "d0357"}
+{"source": "clinc150/validation", "source_row": 882, "text": "what kind of miles per gallon do i get while driving through a city", "intent": "mpg", "route": "none", "oos_type": "unrelated_domain", "id": "d0358"}
+{"source": "banking77/train", "source_row": 5204, "text": "Why would my payment still show as pending?", "intent": "pending_card_payment", "route": "payments", "id": "d0359"}
+{"source": "banking77/train", "source_row": 9582, "text": "My card expires soon, will you send me one automatically?", "intent": "card_about_to_expire", "route": "cards", "id": "d0360"}
+{"source": "banking77/train", "source_row": 3804, "text": "Why do I need to verify my identity?", "intent": "why_verify_identity", "route": "account", "id": "d0361"}
+{"source": "banking77/train", "source_row": 2238, "text": "What's the limit to how much I can top up?", "intent": "top_up_limits", "route": "topup_cash", "id": "d0362"}
+{"source": "banking77/train", "source_row": 8354, "text": "The rate applied to my foreign currency at an ATM was incorrect.", "intent": "wrong_exchange_rate_for_cash_withdrawal", "route": "fees_fx", "id": "d0363"}
+{"source": "clinc150/validation", "source_row": 3075, "text": "what's the best dog food to feed my puppy", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0364"}
+{"source": "clinc150/validation", "source_row": 2087, "text": "i need kilograms to milligrams", "intent": "measurement_conversion", "route": "none", "oos_type": "unrelated_domain", "id": "d0365"}
+{"source": "banking77/train", "source_row": 2225, "text": "I need help as fast as possible! I made a mistake on my most recent transfer; can you please stop it before it goes through?", "intent": "cancel_transfer", "route": "payments", "id": "d0366"}
+{"source": "banking77/train", "source_row": 6803, "text": "I purchased something about one to two weeks ago but for some reason the payment was returned to my account today even though I've already received one of the items. Can you tell me what's going on?", "intent": "reverted_card_payment?", "route": "payments", "id": "d0367"}
+{"source": "banking77/train", "source_row": 4228, "text": "Do you only use Visa or do you have Mastercard too?", "intent": "visa_or_mastercard", "route": "cards", "id": "d0368"}
+{"source": "banking77/train", "source_row": 8811, "text": "I believe my card has been compromised as there's a cash withdrawal I don't recognize.", "intent": "cash_withdrawal_not_recognised", "route": "topup_cash", "id": "d0369"}
+{"source": "banking77/train", "source_row": 2460, "text": "How can I get cash back? The ATM just gave me the wrong amount that I've been actually charged though...", "intent": "wrong_amount_of_cash_received", "route": "topup_cash", "id": "d0370"}
+{"source": "clinc150/validation", "source_row": 400, "text": "i'm not sure if watermelon is on my shopping list, but if it isn't can you put it on there", "intent": "shopping_list_update", "route": "none", "oos_type": "unrelated_domain", "id": "d0371"}
+{"source": "banking77/train", "source_row": 7531, "text": "The transfer keeps failing , I tried to transfer some money to friends this morning but it keeps getting rejected for some reason, Would you please check the issue?", "intent": "failed_transfer", "route": "payments", "id": "d0372"}
+{"source": "banking77/train", "source_row": 835, "text": "My cash withdrawal is showing as pending, why?", "intent": "pending_cash_withdrawal", "route": "topup_cash", "id": "d0373"}
+{"source": "banking77/train", "source_row": 4838, "text": "My passcode won't work.", "intent": "passcode_forgotten", "route": "account", "id": "d0374"}
+{"source": "banking77/train", "source_row": 2276, "text": "What is the maximum top up?", "intent": "top_up_limits", "route": "topup_cash", "id": "d0375"}
+{"source": "banking77/train", "source_row": 4866, "text": "What do I do if I can't access my passcode?", "intent": "passcode_forgotten", "route": "account", "id": "d0376"}
+{"source": "banking77/train", "source_row": 886, "text": "What currencies can I have?", "intent": "fiat_currency_support", "route": "fees_fx", "id": "d0377"}
+{"source": "clinc150/validation", "source_row": 3098, "text": "is cnn really fake news", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0378"}
+{"source": "banking77/train", "source_row": 2467, "text": "I could not get the cash I wanted", "intent": "wrong_amount_of_cash_received", "route": "topup_cash", "id": "d0379"}
+{"source": "banking77/train", "source_row": 2796, "text": "i accidentally entered in my retailers information, what should i do next", "intent": "transfer_not_received_by_recipient", "route": "payments", "id": "d0380"}
+{"source": "clinc150/validation", "source_row": 3091, "text": "how do you learn how to play electric violin", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0381"}
+{"source": "clinc150/validation", "source_row": 3020, "text": "can you tell me how to compute price per ounce", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0382"}
+{"source": "banking77/train", "source_row": 4709, "text": "How do I dispute a direct debit on my account?", "intent": "direct_debit_payment_not_recognised", "route": "payments", "id": "d0383"}
+{"source": "banking77/train", "source_row": 2894, "text": "What currency can I use to add money?", "intent": "supported_cards_and_currencies", "route": "fees_fx", "id": "d0384"}
+{"source": "banking77/train", "source_row": 8063, "text": "Where do you need to live to receive card", "intent": "order_physical_card", "route": "cards", "id": "d0385"}
+{"source": "clinc150/validation", "source_row": 2125, "text": "i need to reserve a large room or suite for 2 couples for august 15th through august 18th in seattle", "intent": "book_hotel", "route": "none", "oos_type": "unrelated_domain", "id": "d0386"}
+{"source": "banking77/train", "source_row": 7945, "text": "Can I add money to my account with cash?", "intent": "top_up_by_cash_or_cheque", "route": "topup_cash", "id": "d0387"}
+{"source": "clinc150/validation", "source_row": 1898, "text": "is my order here", "intent": "order_status", "route": "none", "oos_type": "unrelated_domain", "id": "d0388"}
+{"source": "banking77/train", "source_row": 7141, "text": "My account transfer was blocked.", "intent": "beneficiary_not_allowed", "route": "payments", "id": "d0389"}
+{"source": "banking77/train", "source_row": 1536, "text": "What are the steps I need to do if I have a stolen card?", "intent": "lost_or_stolen_card", "route": "cards", "id": "d0390"}
+{"source": "banking77/train", "source_row": 8894, "text": "My account shows that I made a cash withdrawal but I cannot remember doing so!", "intent": "cash_withdrawal_not_recognised", "route": "topup_cash", "id": "d0391"}
+{"source": "banking77/train", "source_row": 9484, "text": "Why do I have a charge for an ATM withdrawal? I thought these were free?", "intent": "cash_withdrawal_charge", "route": "fees_fx", "id": "d0392"}
+{"source": "banking77/train", "source_row": 1676, "text": "Can someone help me unblock my pin?", "intent": "pin_blocked", "route": "cards", "id": "d0393"}
+{"source": "banking77/train", "source_row": 4867, "text": "The app passcode has completely slipped my mind.", "intent": "passcode_forgotten", "route": "account", "id": "d0394"}
+{"source": "banking77/train", "source_row": 9058, "text": "I need to exchange some foreign currency. What's the charge for doing that?", "intent": "exchange_charge", "route": "fees_fx", "id": "d0395"}
+{"source": "banking77/train", "source_row": 302, "text": "How do I know what exchange rate I will get?", "intent": "exchange_rate", "route": "fees_fx", "id": "d0396"}
+{"source": "clinc150/validation", "source_row": 2733, "text": "add welcome to the jungle to my workout mix", "intent": "update_playlist", "route": "none", "oos_type": "unrelated_domain", "id": "d0397"}
+{"source": "banking77/train", "source_row": 810, "text": "My ATM withdrawal is taking forever", "intent": "pending_cash_withdrawal", "route": "topup_cash", "id": "d0398"}
+{"source": "banking77/train", "source_row": 755, "text": "Hey, I tried to withdraw some cash earlier and it's saying it's pending? Will I be charged for this?", "intent": "pending_cash_withdrawal", "route": "topup_cash", "id": "d0399"}
+{"source": "banking77/train", "source_row": 7756, "text": "How do I verify the top up?", "intent": "verify_top_up", "route": "topup_cash", "id": "d0400"}
+{"source": "banking77/train", "source_row": 2057, "text": "How do I know if my top-up went through?", "intent": "pending_top_up", "route": "topup_cash", "id": "d0401"}
+{"source": "clinc150/validation", "source_row": 1451, "text": "initiate a call to robert", "intent": "make_call", "route": "none", "oos_type": "unrelated_domain", "id": "d0402"}
+{"source": "banking77/train", "source_row": 2251, "text": "How much am I allowed to top-up?", "intent": "top_up_limits", "route": "topup_cash", "id": "d0403"}
+{"source": "banking77/train", "source_row": 547, "text": "The exchange rate is incorrect for something I bought", "intent": "card_payment_wrong_exchange_rate", "route": "fees_fx", "id": "d0404"}
+{"source": "banking77/train", "source_row": 2974, "text": "I would like to top up via credit card, which credit cards do you support?", "intent": "supported_cards_and_currencies", "route": "fees_fx", "id": "d0405"}
+{"source": "banking77/train", "source_row": 526, "text": "Why is the exchange rate for my payment incorrect?", "intent": "card_payment_wrong_exchange_rate", "route": "fees_fx", "id": "d0406"}
+{"source": "banking77/train", "source_row": 7326, "text": "This transfer incurred a fee that I don't think is right.", "intent": "transfer_fee_charged", "route": "fees_fx", "id": "d0407"}
+{"source": "banking77/train", "source_row": 1724, "text": "I put the wrong pin too many times and now it is blocked. Can you help me unblock it?", "intent": "pin_blocked", "route": "cards", "id": "d0408"}
+{"source": "banking77/train", "source_row": 7176, "text": "A transfer I sent was received in less than the full amount I originally sent, and now I have to send additional funds to cover the full amount. What happened?", "intent": "transfer_fee_charged", "route": "fees_fx", "id": "d0409"}
+{"source": "banking77/train", "source_row": 7028, "text": "why didnt a transfer to my account process", "intent": "beneficiary_not_allowed", "route": "payments", "id": "d0410"}
+{"source": "banking77/train", "source_row": 8518, "text": "I topped up my card but the app rejected it.", "intent": "top_up_failed", "route": "topup_cash", "id": "d0411"}
+{"source": "banking77/train", "source_row": 7622, "text": "Can I add money to top up my account via a bank transfer?", "intent": "transfer_into_account", "route": "payments", "id": "d0412"}
+{"source": "banking77/train", "source_row": 31, "text": "I would like to track the card you sent to me.", "intent": "card_arrival", "route": "cards", "id": "d0413"}
+{"source": "clinc150/validation", "source_row": 788, "text": "when will my vacation get okayed", "intent": "pto_request_status", "route": "none", "oos_type": "unrelated_domain", "id": "d0414"}
+{"source": "banking77/train", "source_row": 6903, "text": "Can I change my PIN at any ATM?", "intent": "change_pin", "route": "cards", "id": "d0415"}
+{"source": "banking77/train", "source_row": 6279, "text": "I cannot get my card out of the ATM.", "intent": "card_swallowed", "route": "cards", "id": "d0416"}
+{"source": "banking77/train", "source_row": 4833, "text": "Why doesn't my passcode work?", "intent": "passcode_forgotten", "route": "account", "id": "d0417"}
+{"source": "banking77/train", "source_row": 6997, "text": "Tell me what ATMs allow me to change my PIN.", "intent": "change_pin", "route": "cards", "id": "d0418"}
+{"source": "banking77/train", "source_row": 708, "text": "The $1.00 has still not been reverted as indicated in the previous email.", "intent": "extra_charge_on_statement", "route": "fees_fx", "id": "d0419"}
+{"source": "banking77/train", "source_row": 3303, "text": "I tried using a check to update my balance, but it isn't work? Is something wrong?", "intent": "balance_not_updated_after_cheque_or_cash_deposit", "route": "topup_cash", "id": "d0420"}
+{"source": "banking77/train", "source_row": 2325, "text": "Is there any amount in which I would get cut off from topping up?", "intent": "top_up_limits", "route": "topup_cash", "id": "d0421"}
+{"source": "banking77/train", "source_row": 175, "text": "Can I reactivate a card?", "intent": "card_linking", "route": "cards", "id": "d0422"}
+{"source": "banking77/train", "source_row": 4481, "text": "What should I do if I think someone is using my card without my permission?", "intent": "compromised_card", "route": "cards", "id": "d0423"}
+{"source": "banking77/train", "source_row": 9831, "text": "What has to be done to verify my identity?", "intent": "verify_my_identity", "route": "account", "id": "d0424"}
+{"source": "clinc150/validation", "source_row": 2776, "text": "do you know any jokes about librarians", "intent": "tell_joke", "route": "none", "oos_type": "unrelated_domain", "id": "d0425"}
+{"source": "banking77/train", "source_row": 1887, "text": "Am I able to do a SWIFT transfer?", "intent": "top_up_by_bank_transfer_charge", "route": "fees_fx", "id": "d0426"}
+{"source": "banking77/train", "source_row": 9208, "text": "What needs to be done to activate and use a card?", "intent": "activate_my_card", "route": "cards", "id": "d0427"}
+{"source": "clinc150/validation", "source_row": 3067, "text": "how many firewalls should i have and what type", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0428"}
+{"source": "banking77/train", "source_row": 7351, "text": "I would like to receive my salary in a different currency. How does that work?", "intent": "receiving_money", "route": "payments", "id": "d0429"}
+{"source": "banking77/train", "source_row": 7983, "text": "Can cash be used in physical locations to top up?", "intent": "top_up_by_cash_or_cheque", "route": "topup_cash", "id": "d0430"}
+{"source": "banking77/train", "source_row": 3124, "text": "Any place that takes Mastercard would be fine.", "intent": "card_acceptance", "route": "cards", "id": "d0431"}
+{"source": "banking77/train", "source_row": 2928, "text": "I'd like to use my American Express to place money into my account.", "intent": "supported_cards_and_currencies", "route": "fees_fx", "id": "d0432"}
+{"source": "banking77/train", "source_row": 6677, "text": "When can I expect my transfer to reach my account?", "intent": "transfer_timing", "route": "payments", "id": "d0433"}
+{"source": "clinc150/validation", "source_row": 3042, "text": "what is naval engineering", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0434"}
+{"source": "banking77/train", "source_row": 310, "text": "How are exchange rates calculated at this bank?", "intent": "exchange_rate", "route": "fees_fx", "id": "d0435"}
+{"source": "banking77/train", "source_row": 2461, "text": "Please help me with the amount that i have withdrawn from the ATM today, the ATM has given me wrong sum of amount, and i could see that the app is displaying the greater amount than taken out.", "intent": "wrong_amount_of_cash_received", "route": "topup_cash", "id": "d0436"}
+{"source": "banking77/train", "source_row": 6231, "text": "I need to close my account.  Your company is terrible!", "intent": "terminate_account", "route": "account", "id": "d0437"}
+{"source": "banking77/train", "source_row": 6280, "text": "An ATM machine didn't return my card.", "intent": "card_swallowed", "route": "cards", "id": "d0438"}
+{"source": "clinc150/validation", "source_row": 402, "text": "please add bananas to my shopping list unless i already did", "intent": "shopping_list_update", "route": "none", "oos_type": "unrelated_domain", "id": "d0439"}
+{"source": "banking77/train", "source_row": 7753, "text": "Is the verification number on the top up card", "intent": "verify_top_up", "route": "topup_cash", "id": "d0440"}
+{"source": "clinc150/validation", "source_row": 493, "text": "make a reservation for wheeler party of 3 for 5pm at andrea's steakhouse", "intent": "restaurant_reservation", "route": "none", "oos_type": "unrelated_domain", "id": "d0441"}
+{"source": "banking77/train", "source_row": 3757, "text": "I need to update my phone number.", "intent": "edit_personal_details", "route": "account", "id": "d0442"}
+{"source": "banking77/train", "source_row": 8129, "text": "How to receive the actual card", "intent": "order_physical_card", "route": "cards", "id": "d0443"}
+{"source": "banking77/train", "source_row": 7716, "text": "How do I verify the top-up?", "intent": "verify_top_up", "route": "topup_cash", "id": "d0444"}
+{"source": "banking77/train", "source_row": 6249, "text": "What do I do if I can't get my card out of the ATM?", "intent": "card_swallowed", "route": "cards", "id": "d0445"}
+{"source": "clinc150/validation", "source_row": 3036, "text": "does hypnosis work to break bad habits", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0446"}
+{"source": "clinc150/validation", "source_row": 1609, "text": "how good are the review for yardhouse", "intent": "restaurant_reviews", "route": "none", "oos_type": "unrelated_domain", "id": "d0447"}
+{"source": "banking77/train", "source_row": 3749, "text": "My details need to be changed, how can I do so?", "intent": "edit_personal_details", "route": "account", "id": "d0448"}
+{"source": "banking77/train", "source_row": 8434, "text": "Is it possible to get a disposable virtual card as well?", "intent": "get_disposable_virtual_card", "route": "cards", "id": "d0449"}
+{"source": "banking77/train", "source_row": 9880, "text": "Can I get a card in the EU?", "intent": "country_support", "route": "account", "id": "d0450"}
+{"source": "banking77/train", "source_row": 9818, "text": "Do I need any kind of proof for the identity check?", "intent": "verify_my_identity", "route": "account", "id": "d0451"}
+{"source": "banking77/train", "source_row": 911, "text": "Can you tell me how many currencies I can hold?", "intent": "fiat_currency_support", "route": "fees_fx", "id": "d0452"}
+{"source": "banking77/train", "source_row": 5983, "text": "I tried to used my card in a shop and the transaction was declined.", "intent": "declined_card_payment", "route": "payments", "id": "d0453"}
+{"source": "clinc150/validation", "source_row": 2133, "text": "i am looking for a hotel in new york city that has good reviews", "intent": "book_hotel", "route": "none", "oos_type": "unrelated_domain", "id": "d0454"}
+{"source": "banking77/train", "source_row": 3090, "text": "why hasn't my virtual card come yet?", "intent": "getting_virtual_card", "route": "cards", "id": "d0455"}
+{"source": "banking77/train", "source_row": 4275, "text": "How can I transfer money using my credit card?", "intent": "topping_up_by_card", "route": "topup_cash", "id": "d0456"}
+{"source": "banking77/train", "source_row": 5338, "text": "My phone got stolen, how can I use the app?", "intent": "lost_or_stolen_phone", "route": "account", "id": "d0457"}
+{"source": "clinc150/validation", "source_row": 3052, "text": "how are my cannabis stocks doing", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0458"}
+{"source": "banking77/train", "source_row": 1124, "text": "Can I have money transferred into my account at different intervals along my trip?", "intent": "automatic_top_up", "route": "topup_cash", "id": "d0459"}
+{"source": "banking77/train", "source_row": 8677, "text": "There is a missing transfer on my account", "intent": "balance_not_updated_after_bank_transfer", "route": "payments", "id": "d0460"}
+{"source": "banking77/train", "source_row": 4146, "text": "Do I have to pick a creditcard brand?", "intent": "visa_or_mastercard", "route": "cards", "id": "d0461"}
+{"source": "banking77/train", "source_row": 4870, "text": "I cannot remember my passcode.", "intent": "passcode_forgotten", "route": "account", "id": "d0462"}
+{"source": "banking77/train", "source_row": 3963, "text": "The app doesn't think it's me.", "intent": "unable_to_verify_identity", "route": "account", "id": "d0463"}
+{"source": "banking77/train", "source_row": 3502, "text": "my statement contains an unknown payment", "intent": "card_payment_not_recognised", "route": "payments", "id": "d0464"}
+{"source": "banking77/train", "source_row": 3730, "text": "I just got married and need to change my name on the account", "intent": "edit_personal_details", "route": "account", "id": "d0465"}
+{"source": "clinc150/validation", "source_row": 1793, "text": "turn down your volume please", "intent": "change_volume", "route": "none", "oos_type": "unrelated_domain", "id": "d0466"}
+{"source": "banking77/train", "source_row": 6163, "text": "if im not using my account should i close it or just let it sit", "intent": "terminate_account", "route": "account", "id": "d0467"}
+{"source": "clinc150/validation", "source_row": 3024, "text": "what is the purpose or benefit of a cash advance", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0468"}
+{"source": "banking77/train", "source_row": 6263, "text": "The ATM did not give me my card back?", "intent": "card_swallowed", "route": "cards", "id": "d0469"}
+{"source": "banking77/train", "source_row": 3048, "text": "where can i have a virtual card", "intent": "getting_virtual_card", "route": "cards", "id": "d0470"}
+{"source": "banking77/train", "source_row": 3899, "text": "I need help verifying my identity.", "intent": "unable_to_verify_identity", "route": "account", "id": "d0471"}
+{"source": "clinc150/validation", "source_row": 207, "text": "give me a cool fact about potatoes", "intent": "fun_fact", "route": "none", "oos_type": "unrelated_domain", "id": "d0472"}
+{"source": "banking77/train", "source_row": 1814, "text": "I am having problems with my contactless.", "intent": "contactless_not_working", "route": "cards", "id": "d0473"}
+{"source": "banking77/train", "source_row": 5021, "text": "Hi, I am unable to use my card in ATM. I had tried my card in two ATMs but both ATMs declined it. Could you please check my account?", "intent": "declined_cash_withdrawal", "route": "topup_cash", "id": "d0474"}
+{"source": "banking77/train", "source_row": 714, "text": "Why would there be an extra charge on my app?", "intent": "extra_charge_on_statement", "route": "fees_fx", "id": "d0475"}
+{"source": "banking77/train", "source_row": 5340, "text": "I accidentally left my phone at the hotel so now I'm not able to use the app.", "intent": "lost_or_stolen_phone", "route": "account", "id": "d0476"}
+{"source": "banking77/train", "source_row": 4285, "text": "How do I use a card to top up?", "intent": "topping_up_by_card", "route": "topup_cash", "id": "d0477"}
+{"source": "banking77/train", "source_row": 5324, "text": "I can't use the app because I got mugged yesterday and they took everything. I need some help.", "intent": "lost_or_stolen_phone", "route": "account", "id": "d0478"}
+{"source": "banking77/train", "source_row": 1789, "text": "I've tried using my contactless in several locations today and it's not working anywhere. It seemed fine before. How do I get it to work again?", "intent": "contactless_not_working", "route": "cards", "id": "d0479"}
+{"source": "clinc150/validation", "source_row": 3050, "text": "how the birds fly", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0480"}
+{"source": "clinc150/validation", "source_row": 3030, "text": "find out for me as to why people get autism", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0481"}
+{"source": "banking77/train", "source_row": 6526, "text": "How do I verify my source of funds?", "intent": "verify_source_of_funds", "route": "account", "id": "d0482"}
+{"source": "banking77/train", "source_row": 9125, "text": "Is USD free to top up with a US card?", "intent": "top_up_by_card_charge", "route": "fees_fx", "id": "d0483"}
+{"source": "banking77/train", "source_row": 383, "text": "Can you explain your exchange rates basis?", "intent": "exchange_rate", "route": "fees_fx", "id": "d0484"}
+{"source": "banking77/train", "source_row": 6107, "text": "My transfer's stuck on pending.", "intent": "pending_transfer", "route": "payments", "id": "d0485"}
+{"source": "banking77/train", "source_row": 7234, "text": "Will I be charged for transfers?", "intent": "transfer_fee_charged", "route": "fees_fx", "id": "d0486"}
+{"source": "banking77/train", "source_row": 5668, "text": "Declined, transfer not completed.", "intent": "declined_transfer", "route": "payments", "id": "d0487"}
+{"source": "clinc150/validation", "source_row": 3059, "text": "how high does my sat score need to be to get into harvard", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0488"}
+{"source": "banking77/train", "source_row": 9048, "text": "What's the fee for exchange of foreign currencies?", "intent": "exchange_charge", "route": "fees_fx", "id": "d0489"}
+{"source": "clinc150/validation", "source_row": 3072, "text": "which nations are not democratic", "intent": "oos", "route": "none", "oos_type": "clinc_oos", "id": "d0490"}
+{"source": "banking77/train", "source_row": 4854, "text": "I can't remember my password.", "intent": "passcode_forgotten", "route": "account", "id": "d0491"}
+{"source": "banking77/train", "source_row": 9126, "text": "how much do you charge to top up US cards?", "intent": "top_up_by_card_charge", "route": "fees_fx", "id": "d0492"}
+{"source": "banking77/train", "source_row": 1617, "text": "I have kids and I'm curious at what age could they start to use your service.", "intent": "age_limit", "route": "account", "id": "d0493"}
+{"source": "clinc150/validation", "source_row": 2138, "text": "make me a reservation in tampa from may 2 to may 4", "intent": "book_hotel", "route": "none", "oos_type": "unrelated_domain", "id": "d0494"}
+{"source": "banking77/train", "source_row": 6189, "text": "Your company is lame. Shut down all my account services right now.", "intent": "terminate_account", "route": "account", "id": "d0495"}
+{"source": "banking77/train", "source_row": 640, "text": "I was made to pay an additional pound!", "intent": "extra_charge_on_statement", "route": "fees_fx", "id": "d0496"}
+{"source": "banking77/train", "source_row": 2298, "text": "Do you limit my top-offs?", "intent": "top_up_limits", "route": "topup_cash", "id": "d0497"}
+{"source": "banking77/train", "source_row": 878, "text": "Why has my deposit in the ATM not cleared yet?", "intent": "pending_cash_withdrawal", "route": "topup_cash", "id": "d0498"}
+{"source": "banking77/train", "source_row": 6568, "text": "where did my funds come from?", "intent": "verify_source_of_funds", "route": "account", "id": "d0499"}

@@ -1,0 +1,31 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	router(router)
+	cards(cards)
+	payments(payments)
+	topup_cash(topup_cash)
+	account(account)
+	fees_fx(fees_fx)
+	none(none)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> router;
+	router -.-> account;
+	router -.-> cards;
+	router -.-> fees_fx;
+	router -.-> none;
+	router -.-> payments;
+	router -.-> topup_cash;
+	account --> __end__;
+	cards --> __end__;
+	fees_fx --> __end__;
+	none --> __end__;
+	payments --> __end__;
+	topup_cash --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

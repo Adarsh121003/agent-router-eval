@@ -1,0 +1,31 @@
+{
+  "bootstrap": "percentile, 1,000 resamples, seed 42, over the 1,000 test requests",
+  "mcnemar_exact": {
+    "R2 LLM zero-shot vs R5 logreg (all)": {
+      "only_a_correct": 69,
+      "only_b_correct": 102,
+      "p_value": 0.014162270035590603,
+      "p_holm": 0.014162270035590603
+    },
+    "R3 LLM few-shot vs R5 logreg (all)": {
+      "only_a_correct": 67,
+      "only_b_correct": 112,
+      "p_value": 0.0009528945421307041,
+      "p_holm": 0.0019057890842614081
+    },
+    "R6 cascade (R5 -> R3) vs R5 logreg (all)": {
+      "only_a_correct": 29,
+      "only_b_correct": 4,
+      "p_value": 1.0928604751825333e-05,
+      "p_holm": 3.2785814255476e-05
+    },
+    "R7 gate + cascade vs R6 cascade (R5 -> R3)": {
+      "only_a_correct": 24,
+      "only_b_correct": 0,
+      "p_value": 1.1920928955078125e-07,
+      "p_holm": 4.76837158203125e-07
+    }
+  },
+  "best_non_llm": "R5 logreg (all)",
+  "best_llm": "R2 LLM zero-shot"
+}

@@ -1,0 +1,100 @@
+{
+  "dev_size": 500,
+  "train_pool_size": 9601,
+  "R1 keywords": {
+    "dev_accuracy_all": 0.802
+  },
+  "R3 LLM few-shot": {
+    "few_shot_examples": [
+      {
+        "text": "Why is my refund not visible on my statement?",
+        "route": "payments"
+      },
+      {
+        "text": "Where are my funds? I topped off my car but it didn't seem to complete.",
+        "route": "topup_cash"
+      },
+      {
+        "text": "How do I update my address?",
+        "route": "account"
+      },
+      {
+        "text": "I need to be made aware when I am being charged an extra amount for payments please. I looked over the app earlier and noticed an additional feel related to one of the payments. I was not warned about this before.",
+        "route": "fees_fx"
+      },
+      {
+        "text": "Where do I go to update details?",
+        "route": "account"
+      },
+      {
+        "text": "what is the largest state in the us",
+        "route": "none"
+      },
+      {
+        "text": "Is there a topping up limit?",
+        "route": "topup_cash"
+      },
+      {
+        "text": "Currently I can't get my card to work.",
+        "route": "cards"
+      },
+      {
+        "text": "What is this extra fee while I was doing a transfer?",
+        "route": "fees_fx"
+      },
+      {
+        "text": "what is the current market trend",
+        "route": "none"
+      },
+      {
+        "text": "I was doing a transfer and received a \"decline\" message.",
+        "route": "payments"
+      },
+      {
+        "text": "What is the expected delivery date of my card?",
+        "route": "cards"
+      }
+    ]
+  },
+  "R4 embedding centroid": {
+    "threshold": 0.7549266219139099,
+    "dev_accuracy_all": 0.828,
+    "train_examples": 9601
+  },
+  "R5 C selection (dev accuracy_all)": {
+    "1.0": 0.876,
+    "10.0": 0.898,
+    "100.0": 0.898
+  },
+  "R5 C": 10.0,
+  "R5 label choice": "intent labels summed to agents; agent labels gave dev accuracy_all 0.796 (C=10, all data) vs 0.898 for intent labels in a dev-only comparison",
+  "R5 logreg (10/intent)": {
+    "threshold": 0.375926139036892,
+    "dev_accuracy_all": 0.842,
+    "train_examples": 770
+  },
+  "R5 logreg (50/intent)": {
+    "threshold": 0.46487723651807755,
+    "dev_accuracy_all": 0.888,
+    "train_examples": 3818
+  },
+  "R5 logreg (all)": {
+    "threshold": 0.6123852322762104,
+    "dev_accuracy_all": 0.898,
+    "train_examples": 9601
+  },
+  "R6 cascade (R5 -> R3)": {
+    "threshold_on_R5_score": 0.6263726034230785,
+    "dev_accuracy_all": 0.92,
+    "dev_share_to_llm": 0.244,
+    "test_share_to_llm": 0.222
+  },
+  "R7 gate + cascade": {
+    "gate_threshold_on_centroid_similarity": 0.7262744903564453,
+    "cascade_threshold_on_R5_score": 0.6263726034230785,
+    "dev_accuracy_all": 0.938,
+    "dev_share_gated": 0.156,
+    "test_share_gated": 0.171,
+    "test_share_to_llm": 0.075
+  }
+}

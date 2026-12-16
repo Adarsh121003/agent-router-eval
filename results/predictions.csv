@@ -1,0 +1,1001 @@
+id,text,gold,R1 keywords,R2 LLM zero-shot,R3 LLM few-shot,R4 embedding centroid,R5 logreg (10/intent),R5 logreg (50/intent),R5 logreg (all),R6 cascade (R5 -> R3),R7 gate + cascade
+t0000,Why did I not get my cash back after I withdrew?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0001,There is a suspicious cash withdraw on the account.,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0002,"lost phone, dont want others to access account",account,account,account,account,account,account,account,account,account,account
+t0003,what's 15% of 68,none,none,none,none,none,none,topup_cash,none,none,none
+t0004,What is needed to prove my identity?,account,account,account,account,account,account,account,account,account,account
+t0005,Can I still use the app if I switched phones?,account,none,account,account,account,none,account,account,account,account
+t0006,don't forget to set an alarm for noon,none,none,none,none,none,none,none,none,none,none
+t0007,I like Mastercard better.,cards,cards,cards,none,none,cards,cards,cards,cards,cards
+t0008,How much am I charged to receive money?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0009,I made this payment days ago so why hasn't it gone through yet?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0010,i transfered however its still pending,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0011,how many gallons do i have left in my gas tank,none,none,none,none,none,none,none,none,none,none
+t0012,why did we elect this woman who made amazon leave and take its jobs with it,none,none,none,none,none,none,none,none,none,none
+t0013,"You keep declining my transfers? It's always been working really well so far, but when I tried to buy something just now the card got declined. I tried couple times already but same thing.",payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0014,"I ordered something ages ago online but it's simply not arriving. I've got enough! Give me back my money, I'm not paying these people.",payments,none,payments,payments,payments,payments,payments,payments,payments,payments
+t0015,Can you unlock my pin? I think I entered the wrong pin too many times.,cards,cards,cards,cards,account,cards,cards,cards,cards,cards
+t0016,tell me how many days off i have taken so far,none,none,account,none,none,none,none,none,none,none
+t0017,"My disposable virtual card was rejected by the merchant, please help?",cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0018,I need my funds verified.,account,account,account,account,account,account,account,account,account,account
+t0019,when is the best time of year for pruning,none,none,none,none,none,none,none,none,none,none
+t0020,"I need to top up cash, How do I do it?",topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0021,how much is it to get more data on my phone plan,none,account,fees_fx,none,none,none,none,none,none,none
+t0022,The card got declined twice when I tried to use it to buy something online yesterday.,payments,payments,payments,cards,cards,none,payments,none,cards,cards
+t0023,find me an uber to the liberty bell,none,none,none,none,none,none,none,none,none,none
+t0024,"If I use a European bank card for top up, Do I get charged?",fees_fx,fees_fx,topup_cash,topup_cash,cards,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0025,I should have received a refund however it is not showing on my statement,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0026,What kind of fiat currency can I used for holding and exchange?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0027,was einstein right to be scared of spooky action at a distance,none,none,none,none,none,none,none,none,none,none
+t0028,I need to update my current address,account,account,account,account,account,account,account,account,account,account
+t0029,My funding to my card didn't go through.,topup_cash,cards,topup_cash,topup_cash,payments,payments,payments,none,topup_cash,topup_cash
+t0030,I want to go back on what I did this morning,payments,none,account,none,none,none,payments,payments,payments,payments
+t0031,What are the steps to getting a virtual card?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0032,Will there be additional costs of I make a withdrawal from a local ATM of British pounds? I need some cash to feel comfortable on the journey home,fees_fx,topup_cash,topup_cash,topup_cash,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0033,"I don't know if this is an issue with the ATM or my account, but I just tried withdrawing 30 pounds from the ATM I'm at now and it only gave me 10. Is this a glitch or what exactly is going on?",topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0034,"If I have this card, which ATMs can I go to?",topup_cash,topup_cash,topup_cash,topup_cash,cards,cards,topup_cash,none,topup_cash,topup_cash
+t0035,"I need to verify my identity, but how do I do that?",account,account,account,account,account,account,account,account,account,account
+t0036,can you look and see how many days off i have taken so far since january,none,none,none,none,none,none,none,none,none,none
+t0037,does my carrier have coverage in europe,none,none,none,none,none,none,account,none,none,none
+t0038,My cash withdrawl was declined why?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0039,My top-up has been cancelled.,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0040,The ATM ate my card.,cards,topup_cash,cards,cards,cards,cards,cards,cards,cards,cards
+t0041,Why did I not get all the cash I asked for?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0042,How do I transfer funds from my American Express into my account?,fees_fx,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0043,When would my card be charged an extra fee for a transaction?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0044,My card is about to expire. How much does it cost to order a new one and how fast will I get it?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0045,"Hello- It is urgent I get a refund on this product. The merchant has not been helpful, what can I do now to get this resolved ASAP?",payments,payments,none,payments,payments,payments,payments,payments,payments,payments
+t0046,There is an extra $1 charge,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0047,Why isn't my transfer going through? I get a message saying it's not possible. I've had no issues in the past.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0048,Can you help me reset my password?,account,account,none,none,account,account,account,account,account,account
+t0049,Where can I change my personal information after I move?,account,none,account,account,account,account,account,account,account,account
+t0050,Are there any limits on where I can use my card?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0051,I sent a cheque  a few days ago and nothing has happened to my account yet. Can you please check on this for me?,topup_cash,topup_cash,topup_cash,topup_cash,payments,payments,topup_cash,topup_cash,topup_cash,topup_cash
+t0052,What are your international exchange rates?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0053,Is it possible to change to another currency?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0054,how long to be seated at carrabas,none,none,none,none,none,none,none,cards,cards,none
+t0055,"How long does it take for transfers to finish?  I sent funds to my pal, and she says that she has not gotten anything.",payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0056,What do I need to do to transfer money into my account?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0057,why is the sky blue,none,none,none,none,none,none,none,none,none,none
+t0058,Do I need to establish I am paid in GBP before a transfer?,payments,payments,fees_fx,fees_fx,payments,payments,payments,payments,payments,payments
+t0059,Why has my transfer failed?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0060,Are there any specific ATMs that this card can be used at?,topup_cash,topup_cash,cards,cards,cards,cards,topup_cash,topup_cash,topup_cash,topup_cash
+t0061,"computer, call alexa",none,none,none,none,none,none,none,none,none,none
+t0062,I need to validate the source of my funds.,account,account,account,account,account,account,account,account,account,account
+t0063,So what about the card PIN?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0064,I have 1 other US card.  Can you take that?,fees_fx,cards,topup_cash,none,cards,cards,cards,none,none,none
+t0065,"This company is bad, please delete my account.",account,account,account,account,account,account,account,account,account,account
+t0066,"I transferred the rent payment for my new place a couple days ago but the landlord says it's not there yet, despite showing up as done on my side. I checked the account number I sent it to and it's definitely correct. Can you please verify if the transaction really went through or not?",payments,account,payments,payments,payments,payments,payments,payments,payments,payments
+t0067,In exchange for top ups will you take fees?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0068,Are there any ATM machines near me?,topup_cash,topup_cash,topup_cash,none,account,cards,topup_cash,topup_cash,topup_cash,topup_cash
+t0069,What countries can I travel to and have access to their currencies?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0070,If I make a top-up are there charges applied?,fees_fx,fees_fx,topup_cash,topup_cash,topup_cash,topup_cash,fees_fx,fees_fx,fees_fx,fees_fx
+t0071,"Hi, As suggested by you, i have asked the seller to initiate the refund, it has been a week and i haven't received my money. Please advise.",payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0072,"I initiated a Bank transfer form Europe, how long will this take?",payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0073,"Please help in finding my card PIN, thank you!",cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0074,"The day before yesterday, I performed a transfer which was within this country. It still hasn't gone through. Can you check on that? The account number is definitely correct, as I've checked and double checked.",payments,account,payments,payments,payments,payments,payments,payments,payments,payments
+t0075,Is there anywhere my card will not be accepted?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0076,Do you have a list of countries you operate in?,account,account,none,none,account,account,account,account,account,account
+t0077,Can I top-up as much as I want?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0078,"got married, need to change account name",account,none,account,account,none,account,account,account,account,account
+t0079,How old do you have to be to be able to open an account?,account,account,account,account,account,account,account,account,account,account
+t0080,I need to change my name what do I do?,account,account,account,account,account,account,account,account,account,account
+t0081,Can you explain why there is a payment showing twice?,payments,payments,payments,payments,fees_fx,payments,payments,payments,payments,payments
+t0082,can you explain a good risk strategy to me,none,none,none,none,none,none,none,none,none,none
+t0083,What steps do I take to verify my identity?,account,account,account,account,account,account,account,account,account,account
+t0084,Why can't I top up?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,cards,none,topup_cash,topup_cash
+t0085,what do i need to do now that my battery is dead,none,none,none,none,none,none,account,account,account,account
+t0086,Can I get a card despite the fact I'm not in the UK?,account,cards,account,account,cards,cards,none,account,account,account
+t0087,My passcode doesn't work,account,account,account,account,account,account,account,account,account,account
+t0088,What do I do if I notice a strange withdrawl in my statement?,topup_cash,topup_cash,payments,payments,payments,none,topup_cash,topup_cash,topup_cash,topup_cash
+t0089,I tryed to make a top-up with cryptocurrency but the payment was referted.,topup_cash,fees_fx,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0090,can you check to see which parking garages are open downtown,none,none,none,none,none,none,none,none,none,none
+t0091,How many disposable virtual cards can I have?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0092,Why does my statement have these extra charges?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0093,is it ok to feed dogs people food,none,none,none,none,none,none,none,none,none,none
+t0094,There is a payment in the App that is not mine.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0095,tell me which wifi network you are connected to right now,none,none,none,none,none,none,account,none,none,none
+t0096,What are the fees for top-ups?,fees_fx,fees_fx,fees_fx,fees_fx,topup_cash,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0097,I want to know where the funds come from.,account,none,account,account,account,account,account,account,account,account
+t0098,My payment was reverted by the app,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0099,Was my top up reversed?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0100,My virtual card won't work.,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0101,I believe I left my smartphone at the hotel I was staying at.,account,none,account,account,account,account,account,account,account,account
+t0102,What is the source of my money?,account,none,account,account,account,account,account,account,account,account
+t0103,when will tofu expire if i keep it in the freezer,none,none,none,none,none,cards,cards,cards,cards,none
+t0104,Do you know why my card payment is declined?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0105,Can you tell me what currency I can have?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0106,do we know if my reservation for john at bardenay was accepted,none,none,none,none,none,none,none,none,none,none
+t0107,What does a pending transaction mean?,payments,payments,none,payments,payments,payments,payments,payments,payments,payments
+t0108,Can I have my card delivered on a specific day?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0109,do i have enough fuel to travel to san diego from here,none,none,none,none,none,none,none,none,none,none
+t0110,Can I hold money in multiple currencies?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0111,How long is the wait for a US transfer?,payments,payments,fees_fx,fees_fx,payments,payments,payments,payments,payments,payments
+t0112,how long dies it take for transfers to reflect on my balance,payments,payments,fees_fx,fees_fx,payments,payments,payments,payments,payments,payments
+t0113,"My payment has been declined, I thought this issue was fixed!",payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0114,start a portfolio on venture capital funding for me to look over,none,none,none,none,none,none,account,account,account,none
+t0115,"I have a cheque here, can I use it to top off my account?",topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0116,How do I use the app if I don't have my phone with me?,account,account,account,none,account,account,account,account,account,account
+t0117,Do you know if there is a tracking number for the new card you sent me?,cards,payments,cards,none,cards,cards,cards,cards,cards,cards
+t0118,I don't like that I have to fill out so much information about my identity.,account,account,account,account,account,account,account,account,account,account
+t0119,what is the best way for dealing with the airport,none,none,none,none,none,cards,cards,none,none,none
+t0120,i want to know how to change my oil,none,none,none,none,none,none,none,none,none,none
+t0121,Why was I charged for card payment?,fees_fx,fees_fx,payments,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0122,what should you do if you can't be bothered to get out of bed,none,none,none,none,none,none,none,none,none,none
+t0123,"How do I freeze my bank card, as there has been a strange withdrawal?",topup_cash,topup_cash,cards,cards,topup_cash,none,topup_cash,topup_cash,topup_cash,topup_cash
+t0124,What is the tracking number for the card you sent?,cards,payments,cards,none,cards,cards,cards,cards,cards,cards
+t0125,what stores are at my local mall,none,none,none,none,none,none,none,none,none,none
+t0126,Please delete my account.,account,account,account,account,account,account,account,account,account,account
+t0127,What are the age requirements for opening an account?,account,account,account,account,account,account,account,account,account,account
+t0128,Can I use the system Google Pay for top-ups?,cards,topup_cash,cards,cards,topup_cash,topup_cash,cards,none,cards,cards
+t0129,I moved.  Where do I update my details?,account,none,account,account,account,account,account,account,account,account
+t0130,The app doesn't believe that I am me,account,none,account,account,account,account,account,account,account,account
+t0131,What do I need to do to activate my new card?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0132,This company sucks! Can you delete my account?,account,account,account,account,account,account,account,account,account,account
+t0133,How come my cash deposit is not showing up. This can't be right. There must be some mistake. Where did my cash go. You better not have lost it as I need this money asap.,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0134,"If my card is about to expire, do I need to order a new one?",cards,cards,cards,account,cards,cards,cards,cards,cards,cards
+t0135,i want to take the 8am meeting with sam on monday the 5th off my calendar,none,none,none,none,none,cards,none,none,none,none
+t0136,mickey mouse is a huge part of disney,none,none,none,none,none,none,none,none,none,none
+t0137,It seems I was overcharged when I used an ATM while on vacation. If I knew about your fees in advance I sure would have gone somewhere else.,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0138,Please check payments on my card. There is a duplicate and I only bought it once.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0139,Hello. I'm on holiday and didn't bring any cash with me. I need to withdrawal my home currency from one of your machines. Do you have any that will do this and is there a charge?,fees_fx,fees_fx,topup_cash,topup_cash,fees_fx,none,fees_fx,fees_fx,fees_fx,fees_fx
+t0140,What countries do you currently do business in?,account,account,none,none,account,account,account,account,account,account
+t0141,are indians nowadays reminiscent of a decade ago,none,none,none,none,none,none,account,account,account,none
+t0142,Is there a way my new card can be renewed?,cards,cards,cards,none,cards,cards,cards,cards,cards,cards
+t0143,what's the tire pressure of my tires,none,none,none,none,none,none,none,none,none,none
+t0144,Will you accept a cheque to top up my account?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0145,I don't understand why it says I have to verify the top-up.,topup_cash,topup_cash,topup_cash,account,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0146,My transfer has been declined and I know it should have went through.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0147,My new card keeps getting declined. I was very excited to use it for the first time today. Why is this doing this?,payments,payments,cards,cards,cards,cards,payments,payments,payments,payments
+t0148,How long will it take for my transferred money to show up?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0149,Where do you deliver cards by mail?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0150,I need help with a lost card,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0151,why couldn't I get cash in the ATM?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0152,Why was a charged a fee for using the card?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0153,Where do I go to get the code to verify the top up card?,topup_cash,topup_cash,topup_cash,topup_cash,cards,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0154,I am still waiting for a money transfer to show,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0155,i want to use spanish with you,none,none,none,none,none,cards,cards,none,none,none
+t0156,How do I troubleshoot Google pay top up?,cards,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,cards,cards,cards,cards
+t0157,I was trying to purchase something at the store today and my card has been declined.  Why has this happened?,payments,payments,payments,cards,cards,payments,payments,payments,payments,payments
+t0158,Are there charges for topping up US cards?,fees_fx,fees_fx,fees_fx,topup_cash,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0159,I am confused as to why my transfer could still be pending.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0160,I didn't get the money I transferred,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0161,Why didn't the ATM give me my money?,topup_cash,topup_cash,topup_cash,topup_cash,payments,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0162,The app doesn't recognize me.,account,none,account,account,account,none,account,account,account,account
+t0163,There is a transaction from my account that I don't recognize can you trace back the information so I can make sure it's something I did or not?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0164,The ATM is declining my card. I tried at two different ATMs. Can you tell me if there's anything wrong with my account?,topup_cash,topup_cash,cards,cards,cards,none,topup_cash,topup_cash,topup_cash,topup_cash
+t0165,why do your exchange rates change,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0166,How can I verify my indentity?,account,account,account,account,account,account,account,account,account,account
+t0167,Nothing goes through on my card.,cards,cards,payments,cards,cards,cards,cards,cards,cards,cards
+t0168,I have never been charged a fee for cash withdrawal before. When did that change?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0169,What are the steps in order to activate my new card?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0170,Please help me!  I need to cancel a transaction.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0171,What's the right way to activate my card?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0172,play the next one,none,none,none,none,none,cards,cards,none,none,none
+t0173,Is it possible to get a card if I'm not in the UK?,account,cards,account,account,cards,account,account,account,account,account
+t0174,Can I use your app if I am from the EU?,account,none,account,none,account,none,none,none,none,none
+t0175,your birthday please,none,none,none,none,none,cards,cards,cards,none,none
+t0176,how do i make my android phone more secure,none,account,account,none,none,account,account,account,account,account
+t0177,Is the bank the only place I can change my PIN>,cards,cards,account,none,account,cards,cards,cards,cards,cards
+t0178,"When I deposit cheques and cash, my balance does not update.",topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0179,"text chrissy, i'm on my way",none,none,none,none,none,cards,none,none,none,none
+t0180,Why does top-up need verifying?,topup_cash,topup_cash,account,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0181,Fix my contactless,cards,cards,cards,cards,account,cards,cards,cards,cards,cards
+t0182,I don't have my access code for the app.,account,none,account,account,account,account,account,account,account,account
+t0183,when was my lawn last mowed,none,none,none,none,none,none,none,none,none,none
+t0184,Can I use my American Express to add money to my account?,fees_fx,none,topup_cash,topup_cash,fees_fx,none,fees_fx,fees_fx,fees_fx,fees_fx
+t0185,I am having trouble proving my identity.,account,account,account,account,account,account,account,account,account,account
+t0186,How do I activate a new card?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0187,what is the highest quality carpet available,none,none,none,none,none,none,none,none,none,none
+t0188,"So, I am a new customer and attempted to top up for the very first time today. It's already been pending for half an hour and doesn't seem to be working. I need to please get this fixed.",topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0189,has my top-up has been cancelled,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0190,My transaction to pay for an item was returned to my account.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0191,WTF??? I tried to withdraw some money at a Metro bank on High St. Kensington and without any notice it disappeared in the machine. The bank was already closed so I couldn't do anything. How do I get it back?,cards,topup_cash,topup_cash,topup_cash,payments,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0192,"left phone at hotel, how to access app",account,account,account,account,none,account,account,account,account,account
+t0193,I cannot prove my own identity.,account,account,account,account,account,account,account,account,account,account
+t0194,Does it cost extra to exchange currencies?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0195,How do i transfer money using my credit card?,topup_cash,payments,payments,payments,payments,payments,topup_cash,topup_cash,topup_cash,topup_cash
+t0196,I am highly unsatisfied with this company and want to delete my account!,account,account,account,account,account,account,account,account,account,account
+t0197,I was mugged yesterday and they took everything.  I can't access my app.  What are my next steps?,account,none,account,account,account,account,account,account,account,account
+t0198,I didn't receive the right amount of cash back,topup_cash,topup_cash,payments,topup_cash,payments,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0199,How can I tell what the limit is to top-ups?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0200,How many countries do you support?,account,account,fees_fx,fees_fx,none,account,account,account,account,account
+t0201,how much does it cost to use the parking garage downtown,none,none,none,none,none,none,fees_fx,none,none,none
+t0202,do I need to verify my identity every time I log into my account?,account,account,account,account,account,account,account,account,account,account
+t0203,"I don't find your services useful anymore, how do I delete my account?",account,account,account,account,account,account,account,account,account,account
+t0204,How do I know if my top up was unsuccessful?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0205,What is the reason that my card payment was cancelled?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0206,How do I set a new pin?,cards,cards,cards,account,cards,cards,cards,cards,cards,cards
+t0207,what's the answer to it all,none,none,none,none,none,none,none,none,none,none
+t0208,What can I do about some payments on my card I didn't make.  Please put a freeze on my card till we can figure this out.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0209,Cash deposit to my account but it has not appeared.,topup_cash,topup_cash,topup_cash,topup_cash,payments,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0210,i'd like to start calling you buddy,none,none,none,none,none,cards,none,none,none,none
+t0211,Why was I charged a fee for a transfer?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0212,Do you charge for physical cards,cards,fees_fx,fees_fx,fees_fx,cards,cards,cards,cards,cards,cards
+t0213,"I want to buy cryptocurrency, but your app doesn't let me. Why?",payments,fees_fx,none,none,payments,none,payments,payments,payments,payments
+t0214,change back to the factory set up,none,none,account,none,none,none,cards,none,none,none
+t0215,I'v exhausted all the of times I can try my PIN,cards,cards,cards,cards,none,cards,cards,cards,cards,cards
+t0216,I can't verify my identity.,account,account,account,account,account,account,account,account,account,account
+t0217,I'm in Spain and my stuff has been stolen. My card was with it and I need a new one shipped and the old one frozen.,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0218,"take soda from my shopping list, and while you're at it add tea",none,none,none,none,none,cards,none,none,none,none
+t0219,"I received my American Express card, but I am having problems making it work with Apple pay.  Can you help me with this problem?",cards,payments,cards,cards,cards,cards,none,cards,cards,cards
+t0220,Do you offer additional currency options?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0221,i want to track the card you sent,cards,payments,cards,cards,cards,cards,cards,cards,cards,cards
+t0222,"Can I still use my account, even though the identity verification has not passed yet?",account,account,account,account,account,account,account,account,account,account
+t0223,i need a table at gemma for nine at two,none,none,none,none,none,cards,cards,cards,cards,none
+t0224,What is the fee to receive money?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0225,I need a fast transfer from China?  How fast will it be?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0226,Do I have to pay for exchanging currencies?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0227,I need my PIN,cards,cards,cards,cards,account,cards,cards,cards,cards,cards
+t0228,I know that I am able to make transfers for free.  That was something that I valued.  After I bought something online from abroad I noticed that I got charged a fee?  What is this and can it be removed?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0229,"Hi, I am calling about a recent transaction that has happened on my account.  I recently went to the ATM, and tried to make a withdrawal on my account.  I just happened to check my transaction slip and noticed a fee for my withdrawal.  How can I resolve this, I didn't know fees were charged for this type of action.",fees_fx,fees_fx,fees_fx,fees_fx,payments,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0230,The app will not let me into my account.,account,none,account,account,account,none,none,none,account,account
+t0231,There are some strange charges on my card that I didn't make from a few days ago.  Is my card stolen and if so should I cancel it?  Will I get refunded the charges?,payments,payments,payments,cards,payments,cards,cards,none,cards,cards
+t0232,Pending transfer?,payments,payments,payments,payments,payments,payments,payments,none,payments,payments
+t0233,Can I exchange to EUR?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0234,is it possible to use starch instead of flour,none,none,none,none,none,none,none,none,none,none
+t0235,"great, thanks!",none,none,none,none,none,none,none,none,none,none
+t0236,My account has a weird withdrawal.,topup_cash,topup_cash,topup_cash,account,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0237,I made a deposit of cash and check that has not been added to my balance.,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0238,Are you able to explain the restrictions of the disposable cards?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0239,How do I re-add a card to the app?,cards,cards,cards,account,cards,cards,cards,cards,cards,cards
+t0240,give me restaurant reccomendations,none,none,none,none,none,cards,none,none,none,none
+t0241,I got mugged yesterday and can't use the app.,account,none,cards,account,account,account,account,account,account,account
+t0242,Can I add to my account balance with a cheque?,topup_cash,topup_cash,topup_cash,topup_cash,fees_fx,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0243,what should you do if your laundry machine is making a high pitched whine,none,none,none,none,none,none,none,none,none,none
+t0244,I want to change my name.,account,account,account,account,account,account,account,account,account,account
+t0245,"if i go to columbia, will i need a visa",none,cards,account,none,none,cards,none,none,none,none
+t0246,I have withdrawn cash from ATM but i received the wrong amount. I want cash back as in app its showing actual amount which i got. Please help me in this.,topup_cash,topup_cash,topup_cash,topup_cash,payments,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0247,How much does it cost in fees to use your card?,cards,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0248,HOw do I get my card back after the ATM has pulled it in?,cards,topup_cash,cards,cards,cards,cards,cards,cards,cards,cards
+t0249,"My daughter would like a card as well, how can we make this happen?",cards,cards,cards,account,cards,cards,cards,cards,cards,cards
+t0250,"I got some cash of an ATM earlier but this shows up as pending in the app. How can this be still pending, I've got the cash already?",topup_cash,topup_cash,payments,topup_cash,payments,payments,topup_cash,topup_cash,topup_cash,topup_cash
+t0251,How do i cancel my transaction?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0252,Can I get paid in a different currency?,payments,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,payments,payments,payments,payments
+t0253,I'm trying to transfer money into my account.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0254,What's with not verifying my Id?,account,account,account,account,account,account,account,account,account,account
+t0255,There's a direct debit on my account that I didn't authorize,payments,payments,account,account,payments,payments,payments,payments,payments,payments
+t0256,Where can I obtain my virtual card?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0257,How come you need to know my identity?,account,account,account,account,account,account,account,account,account,account
+t0258,how many books are in piers anthony virtual mode series,none,none,none,none,none,cards,cards,cards,cards,none
+t0259,how do you make sure a bridge doesn't fall down,none,none,none,none,none,none,none,none,none,none
+t0260,help me find the top-up card's verification code?,topup_cash,topup_cash,topup_cash,topup_cash,cards,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0261,Do I need to replace my card if it didn't work when I tried to pay contactless at the shop today?,cards,payments,cards,cards,cards,cards,cards,cards,cards,cards
+t0262,Can you tell my why my card payment has been reverted.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0263,please text john,none,none,none,none,none,none,none,none,none,none
+t0264,Why hasn't my top-up been completed?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0265,I had a duplicate card and got charged twice. How do I resolve this?,payments,payments,payments,payments,cards,payments,payments,payments,payments,payments
+t0266,Do you offer a discount on multiple currency exchanges?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0267,"Hey, I try to make a bank transfer from my UK account a few hours ago, but it haven't show up yet. Please check my account to make sure everything alright with it?",payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0268,I bought something overseas and the wrong exchange rate is on my statement.,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0269,How to change my address.,account,account,account,account,account,account,account,account,account,account
+t0270,what did my best friend do in the kitchen while we were gone,none,none,none,none,none,none,none,none,none,none
+t0271,I would like to see the source of my money.,account,none,account,account,account,account,account,account,account,account
+t0272,i think someone is using my card to withdraw money. Someone stole my wallet. What can I do? it is urgent.,topup_cash,topup_cash,account,cards,cards,cards,none,topup_cash,topup_cash,topup_cash
+t0273,"Someone else is using my card, freeze it.",cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0274,What is the youngest someone can be to open an account?,account,none,account,account,account,account,account,account,account,account
+t0275,Can I order extra cards?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0276,what year did my grandparents get married,none,none,none,none,none,none,account,none,none,none
+t0277,Why has my payment not gone through?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0278,it was great to speak with you,none,none,none,none,none,none,none,none,none,none
+t0279,please connect yourself to my main phone,none,account,none,none,account,account,account,account,account,account
+t0280,If I transfer money from my bank to top-up my account will I be charged?,fees_fx,fees_fx,fees_fx,topup_cash,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0281,"i know i entered the right info, but my top up isn't in my balance",topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0282,Transactions on my card look really weird. I've been charged twice for a couple things this week! Please check this and return the double charged ones.,payments,payments,payments,payments,fees_fx,payments,payments,payments,payments,payments
+t0283,What currencies is an exchange rate calculated in?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0284,Do you have a limit to top ups?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0285,how do you say please in french,none,none,none,none,none,cards,cards,cards,cards,none
+t0286,"I tired to move my money, but my transfer was declined.",payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0287,set a timer for 30 minutes,none,none,none,none,none,none,topup_cash,none,none,none
+t0288,please add the song i'm listening to right now to my relaxation playlist,none,none,none,none,none,cards,none,none,none,none
+t0289,What other methods are there to verify my identity?,account,account,account,account,account,account,account,account,account,account
+t0290,Is there a way to top-up automatically?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0291,I made a transaction but did it to the wrong account.,payments,payments,account,payments,payments,payments,payments,payments,payments,payments
+t0292,can someone look at my check engine light,none,none,none,none,none,none,account,none,none,none
+t0293,Will I be charged if I use European bank card for top up?,fees_fx,fees_fx,topup_cash,topup_cash,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0294,"hello, how's your day",none,none,none,none,none,cards,none,none,none,none
+t0295,how do i learn more about linguistics,none,none,none,none,none,none,none,none,none,none
+t0296,There is a strange payment on my statement. What should I do?,payments,payments,payments,payments,fees_fx,payments,payments,payments,payments,payments
+t0297,There's a cash withdraw on my statement that I didn't make.,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0298,what is the current price of tsla,none,none,none,none,none,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0299,What steps do I need to take to change my card PIN?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0300,I don't know what to do. Should I transfer funds. My account is out of money.,payments,payments,topup_cash,topup_cash,payments,payments,payments,payments,payments,payments
+t0301,Whats the delivery time to the United States?,cards,none,none,none,cards,cards,cards,cards,cards,cards
+t0302,find out how to deodorize a car,none,none,none,none,none,none,none,none,none,none
+t0303,what company is responsible for this design,none,none,none,none,none,none,none,none,none,none
+t0304,I made a withdraw from the ATM this past holiday and it seems like a was charged too much. If I would have   known about these charges I wouldn't have made a withdraw.,fees_fx,fees_fx,topup_cash,topup_cash,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0305,What do I need to do to verify the source of my funds?,account,account,account,account,account,account,account,account,account,account
+t0306,What should I do if I see a payment I didn't make?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0307,"There is an incoming payment into my account, but it is deactivated. Will they still be processed?",fees_fx,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0308,How do I link my replacement card?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0309,I need someone to alert me as to what's going on. I had transferred an amount but the receiver is saying that the amount is somewhat less than what I sent over. I now have to make another transfer to make up the difference.,fees_fx,payments,payments,payments,payments,payments,fees_fx,fees_fx,fees_fx,fees_fx
+t0310,remove the connection to my phone,none,account,account,account,none,account,account,account,account,account
+t0311,When will my balance update after a transfer?,payments,payments,account,fees_fx,payments,payments,payments,payments,payments,payments
+t0312,Can I reset my password?  I don't know what it is.,account,account,none,none,account,account,account,account,account,account
+t0313,How old do I have to be to open an account?,account,account,account,account,account,account,account,account,account,account
+t0314,for what time is my meeting with marketing scheduled,none,none,none,none,none,cards,cards,cards,cards,none
+t0315,"Hello, I am facing the issue with my new card as payments are declining again and again. Please help me in this issue.",payments,payments,cards,cards,payments,payments,payments,payments,payments,payments
+t0316,There is a payment that is not mine.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0317,What will happen if I want to add money using an international card? Will I run into any fees?,fees_fx,fees_fx,fees_fx,topup_cash,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0318,The transfer I just made needs to be cancelled right now. It was my mistake. Please help me cancel it before it goes through!,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0319,Why couldn't I do a transfer to a beneficiary?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0320,I am not able to do contactless.,cards,cards,cards,cards,account,cards,cards,cards,cards,cards
+t0321,How long until my transfer goes through?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0322,What do I need to do to get a refund?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0323,Can you tell me what countries you operate in?,account,account,none,none,account,account,account,account,account,account
+t0324,It wants me to verify the top up. Why?,topup_cash,topup_cash,topup_cash,account,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0325,ignore call,none,none,none,none,none,none,none,none,none,none
+t0326,Can you tell me the total cost of a transfer?,fees_fx,payments,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0327,"Since my card is about to expire, what do I do to get a new one?",cards,cards,cards,account,cards,cards,cards,cards,cards,cards
+t0328,"I topped up by card a while ago and it's still pending, surely it should be done by now?",topup_cash,payments,topup_cash,topup_cash,cards,payments,none,none,topup_cash,topup_cash
+t0329,How do I deposit my paycheck to this account?,payments,topup_cash,topup_cash,topup_cash,account,payments,none,none,topup_cash,topup_cash
+t0330,I'm just wondering when my card will get here.,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0331,My transfer is pending.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0332,I want to top-up using cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0333,The balance on my account wasn't updated after I made a depost.,topup_cash,none,account,account,topup_cash,payments,none,none,account,account
+t0334,Do I have to verify my identity?,account,account,account,account,account,account,account,account,account,account
+t0335,Do I get charged if i am getting money?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0336,see if there are any employment agencies hiring managers right now,none,none,none,none,none,none,account,none,none,none
+t0337,how long should i cook my turkey,none,none,none,none,none,none,none,none,none,none
+t0338,Will you handle EUR?,fees_fx,none,fees_fx,fees_fx,account,none,none,none,fees_fx,fees_fx
+t0339,The refund isn't showing up on my account.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0340,Where can I get a disposable virtual card?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0341,Will it automatically top-up or do I need to do that manually if there isn't much cash left?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0342,I got double charged for a payment so how do I fix that?,payments,payments,payments,fees_fx,fees_fx,payments,payments,payments,payments,payments
+t0343,I don't recognize a debit payment that was made and would like to find out about the payment.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0344,How do I top up my card using your app? I'm new to this.,topup_cash,topup_cash,topup_cash,topup_cash,cards,cards,topup_cash,none,topup_cash,topup_cash
+t0345,I'm pretty sure something went wrong with my exchange. I changed Russian Ruble to UK pounds and was charged way too much!,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0346,I want to top my account by using a bank transfer. How would that work?,payments,payments,topup_cash,topup_cash,topup_cash,payments,payments,payments,payments,payments
+t0347,What fiat currencies are used for holding transactions?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0348,I think my statement has a fraudulent charge,payments,fees_fx,payments,payments,payments,none,none,none,payments,payments
+t0349,"I followed the instructions to transfer money using my card, but then the money disappeared and I don't know what happened.",topup_cash,payments,payments,payments,payments,payments,none,none,payments,payments
+t0350,"I just finished sending money, but it's not logging on the recipient side.",payments,none,payments,payments,payments,payments,payments,payments,payments,payments
+t0351,How long does it take for funds to come through the US to my account?,payments,none,topup_cash,topup_cash,payments,payments,payments,payments,payments,payments
+t0352,Why was I overcharged a pound!?,fees_fx,none,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0353,Can I top up with a cheque?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0354,I topped up but the app did not accept it.,topup_cash,none,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0355,I lost my phone!,account,account,account,account,account,account,account,account,account,account
+t0356,I need to cancel an incorrect transaction.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0357,Can you tell me what to do to reset my passcode?,account,account,account,account,account,account,account,account,account,account
+t0358,Am I able to order a new card and have it sent to me in China?,cards,payments,cards,cards,cards,cards,cards,cards,cards,cards
+t0359,Will I be charged for a SEPA transfer?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0360,Says my transfer can't be completed?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0361,do laundry,none,none,none,none,none,none,none,none,none,none
+t0362,please confirm that i have a reservation for march 1st at 7,none,none,none,none,none,cards,cards,cards,cards,none
+t0363,My salary is in GBP; how can I note this in the app?,payments,none,account,account,account,payments,payments,payments,payments,payments
+t0364,The account transfer I was trying to do failed.,payments,payments,account,payments,payments,payments,payments,payments,payments,payments
+t0365,can i plug in my electronics there like normal,none,none,none,none,none,cards,cards,none,none,none
+t0366,how to remove a stripped bolt,none,none,none,none,none,none,none,none,none,none
+t0367,where can i get the flu shot,none,none,none,none,none,cards,account,none,none,none
+t0368,please give me the name of a few good options for places to eat dinner tonight,none,none,none,none,none,cards,topup_cash,none,none,none
+t0369,Which ATMs accept this placard ?,topup_cash,topup_cash,topup_cash,none,cards,none,none,none,none,none
+t0370,Do I have to do the identity check?,account,account,account,account,account,account,account,account,account,account
+t0371,When will the $1 transaction be credited to me?,fees_fx,payments,topup_cash,topup_cash,payments,none,fees_fx,fees_fx,topup_cash,topup_cash
+t0372,can you tell me the best time to visit downtown when driving,none,none,none,none,none,cards,cards,cards,cards,none
+t0373,There's a direct debit I wish to dispute,payments,payments,payments,payments,fees_fx,payments,payments,payments,payments,payments
+t0374,Any hidden fees associated with the international card if money is added?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0375,can you tell me local crime in my area,none,none,none,none,none,none,account,none,none,none
+t0376,Is there an age limit?,account,account,account,account,account,account,account,account,account,account
+t0377,There's a refund missing from my statement,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0378,My address has changed. How do I report it?,account,account,account,account,account,account,account,account,account,account
+t0379,"denver's timezone is a mystery, i wonder where its located",none,none,none,none,none,none,none,none,none,none
+t0380,How can I see my source of funds?,account,account,account,account,account,account,account,account,account,account
+t0381,Can you please check if I was charged twice?,payments,payments,payments,payments,fees_fx,payments,payments,payments,payments,payments
+t0382,I deposited cash this morning and I am still waiting,topup_cash,topup_cash,topup_cash,topup_cash,payments,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0383,"I do not remember the code, what should I do?",account,none,cards,cards,account,none,account,account,account,account
+t0384,Can I add funds to the card directly from my bank account?,payments,cards,topup_cash,topup_cash,cards,none,none,none,topup_cash,topup_cash
+t0385,Why was I charged multiple times for the same thing?,payments,fees_fx,payments,payments,fees_fx,payments,payments,payments,payments,payments
+t0386,help me find a new position as a programmer,none,none,none,none,none,none,none,none,none,none
+t0387,"I transferred money yesterday, but it still isn't available?",payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0388,Is there any nearby ATM's?,topup_cash,topup_cash,topup_cash,topup_cash,account,cards,topup_cash,topup_cash,topup_cash,topup_cash
+t0389,What is the limit to number of transactions I can do with a disposable card?,cards,payments,cards,topup_cash,cards,cards,cards,cards,cards,cards
+t0390,Can you explain what this random $1 charge is?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0391,"If I request that my funds be held, what currencies do you use?",fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0392,When will my top-up process?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0393,are you real or a computer,none,none,none,none,none,account,account,none,none,none
+t0394,"I think my identity has been stolen, can you check on unauthorized charges?",cards,fees_fx,account,account,account,account,cards,none,account,account
+t0395,Can I make transfers before identity verification?,account,account,account,account,account,none,account,account,account,account
+t0396,Do you know what the restriction of the disposable cards are?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0397,Why do you need to know where my money is coming from?,account,none,account,account,account,account,account,account,account,account
+t0398,can I have a non virtual card?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0399,It seems someone used my card! There are a few transactions from a small town in the middle of nowhere that I definitely have not made! Please prevent them from using it immediately!,cards,payments,cards,cards,cards,cards,cards,cards,cards,cards
+t0400,can you auto-pilot the car,none,none,none,none,none,topup_cash,topup_cash,topup_cash,topup_cash,none
+t0401,"I thought I was going to get a virtual card but I haven't received it yet, how can we resolve this?",cards,payments,cards,cards,cards,cards,cards,cards,cards,cards
+t0402,I need to verify my source of funds,account,account,account,account,account,account,account,account,account,account
+t0403,Which ATMs accept this card?,topup_cash,topup_cash,cards,cards,cards,cards,none,none,cards,cards
+t0404,Why was my cash withdrawal declined?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0405,"I was charge a fee for my transfer, why?",fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0406,Why was I charged an extra fee when paying with my card?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0407,I need information about an extra €1 fee in my statement.,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0408,Where did this 1 euro fee come from?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0409,I attempted to top up but the app denied it.,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0410,are there any school closures today,none,none,none,none,none,none,none,none,none,none
+t0411,I would like to close my account.,account,account,account,account,account,account,account,account,account,account
+t0412,what's the word for trees in norway,none,none,none,none,none,none,none,none,none,none
+t0413,"I tried verifying my ID, but it won't let me.",account,account,account,account,account,account,account,none,account,account
+t0414,Do I need to verify my identity to use my account?,account,account,account,account,account,account,account,account,account,account
+t0415,how to change name,account,none,none,account,none,account,account,account,account,account
+t0416,there's a delay in my top-up,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0417,how do i stop my child from setting small animals on fire for amusement,none,none,none,none,none,none,account,account,account,none
+t0418,"If you send me more cards, are there any charges?",cards,fees_fx,fees_fx,topup_cash,cards,cards,cards,cards,cards,cards
+t0419,"After the transfer, the balance did not update.",payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0420,I wish to close my account. I do not like the service you provide.,account,account,account,account,account,account,account,account,account,account
+t0421,What are the cards and currencies that are supported?,fees_fx,fees_fx,fees_fx,fees_fx,cards,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0422,What is the age to open an account?,account,account,account,account,account,account,account,account,account,account
+t0423,I checked the exchange rate when I withdrew cash. But the actual rate that you applied was different.,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0424,I used the ATM machine to get money out for Holiday shopping and saw the outrageous charges. Why is that? I would not have used the ATM if I had known!,fees_fx,fees_fx,topup_cash,topup_cash,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0425,I'm not sure why I was charged an extra fee for transferring funds.,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0426,What will I need for identity verification?,account,account,account,account,account,account,account,account,account,account
+t0427,can you limit my top up?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0428,How do I report my card stolen?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0429,How can I get my physical card to work?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0430,Can I top up using my car?,topup_cash,topup_cash,none,topup_cash,topup_cash,topup_cash,topup_cash,none,topup_cash,topup_cash
+t0431,Can I link my new card?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0432,Why am I required to do an identity check?,account,account,account,account,account,account,account,account,account,account
+t0433,can you give me the gps location of harvey,none,none,none,none,none,account,none,none,none,none
+t0434,if i'm locked in a bank vault what's the best way to get out,none,none,none,none,account,none,none,none,none,none
+t0435,I want information about the source of funds.,account,account,account,account,account,account,account,account,account,account
+t0436,my phone was taken! can you place cancel my account so no one uses it,account,account,account,account,account,account,account,account,account,account
+t0437,"lost phone, can i still access account?",account,account,account,account,account,account,account,account,account,account
+t0438,I am not being recognized by the app.,account,none,account,account,account,none,account,account,account,account
+t0439,I was supposed to get a purchase refunded but I don't see the money in my account,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0440,How can I top-ff my account using my Apple Watch?,cards,none,none,none,account,none,cards,cards,cards,cards
+t0441,Can friends add to my account,topup_cash,none,account,none,account,none,none,none,none,none
+t0442,What countries do you support?,account,account,fees_fx,fees_fx,account,account,account,account,account,account
+t0443,can you travel outside of the united states without a visa,none,cards,account,none,none,none,account,account,account,none
+t0444,Why do you keep declining my transfers?it was always been working really well so far but when I tried to buy something just now the card got declined . I tried couple of times already  but same thing is happening.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0445,Do you know the closest ATM?,topup_cash,topup_cash,topup_cash,topup_cash,none,cards,topup_cash,topup_cash,topup_cash,topup_cash
+t0446,How do I cancel my card? There are charges on my account that I didn't make.,topup_cash,fees_fx,account,account,payments,none,none,none,account,account
+t0447,I'm really stuck. I don't know why but my card payment has not gone through.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0448,what did the mesopotamians call the creator of the universe,none,none,none,none,none,none,none,none,none,none
+t0449,Why did my my transfer get declined?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0450,Can you help me get rid of my account?,account,none,account,account,account,account,account,account,account,account
+t0451,I would like some help getting a refund back from a seller. It still isn't showing up on my statement and I requested this a long time ago. I'm not sure why it's not returned yet. Can you assist me in getting this money back?,payments,payments,none,payments,payments,payments,payments,payments,payments,payments
+t0452,read my friend's text message,none,none,none,none,none,none,payments,payments,payments,payments
+t0453,What's the U.S. Delivery time?,cards,none,topup_cash,none,account,cards,cards,none,none,none
+t0454,tell me how many blue ties i own,none,none,none,none,none,none,none,none,none,none
+t0455,what is the golden ratio's number,none,none,none,none,none,none,none,none,none,none
+t0456,Can I dispute a payment even if I notice it several weeks after it was made?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0457,Why did I get a fee?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0458,tell me the price of bananas at whole foods this week,none,none,none,none,none,none,none,none,none,none
+t0459,give me my wallet location,none,none,none,none,account,none,none,none,none,none
+t0460,what's my boss' home address,none,account,none,none,none,account,account,account,account,account
+t0461,is my order on its way or what's going on,none,none,payments,cards,payments,cards,cards,cards,cards,cards
+t0462,Can I transfer money to a beneficiery?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0463,The app denied my top-up,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0464,Where is the cash from my cheque I recently deposited?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0465,Are there limits to top-ups?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0466,"I need AUD not GBP, how do I change it?",fees_fx,none,fees_fx,fees_fx,account,cards,none,none,fees_fx,fees_fx
+t0467,I don't think my card payment exchange rate is correct.,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0468,is there a long wait at chili's around 5:00,none,none,none,none,none,none,cards,cards,cards,none
+t0469,please help me set up a vacation request,none,none,none,account,none,none,none,none,account,account
+t0470,How do I get refunded?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0471,Will I be charged a fee for exchanging foreign currencies?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0472,Why would an ATM swallow my card?,cards,topup_cash,cards,cards,cards,cards,cards,cards,cards,cards
+t0473,What can I use a virtual disposable card for?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0474,Can you tell me why I noticed a $1 charge on my statement?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0475,I have a pending cash withdrawal,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0476,So the transfer finally worked but now it's been pending for quite a long time. How long do you expect me to wait for it? It's quite urgent,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0477,Do my kids have to be a certain age to use this service?,account,account,account,account,account,account,account,account,account,account
+t0478,Is a SWIFT transfer okay?,fees_fx,payments,payments,payments,payments,payments,fees_fx,none,payments,payments
+t0479,"I am waiting patiently for a week now for the seller to get back to me and there has been no response, could you please help me further with getting my money back.  Thank you.",payments,none,payments,none,payments,payments,payments,payments,payments,payments
+t0480,The wrong rate was applied to an item I bought in a currency different from mine. Can this be changed?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0481,Help.  I have a stolen card!,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0482,find out what type of wax is needed for a late model ford sedan,none,none,none,none,none,none,none,none,none,none
+t0483,Why was my account charged for using an ATM?,fees_fx,fees_fx,topup_cash,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0484,how long is a bus ride to staples,none,none,none,none,none,cards,cards,cards,cards,none
+t0485,Is PIN delivered separately?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0486,when will i get my order,none,none,cards,none,none,cards,cards,cards,cards,cards
+t0487,What major card payments are accepted?,cards,payments,cards,cards,cards,cards,none,none,cards,cards
+t0488,I cannot seem to find my PIN. Where is it?,cards,cards,cards,cards,account,cards,cards,cards,cards,cards
+t0489,How long will it take to activate my new card?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0490,Can my card be used everywhere?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0491,how long is the bank open until,none,none,none,none,none,none,none,none,none,none
+t0492,there is a transaction on my account that i didnt make,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0493,Which cards and currencies do you support?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0494,Where can I use my card?,cards,cards,cards,cards,cards,cards,cards,none,cards,cards
+t0495,Please give me both a visa and a master card.,cards,cards,cards,none,cards,cards,cards,cards,cards,cards
+t0496,i last got my oil changed when,none,none,none,none,none,none,none,none,none,none
+t0497,Can I have a refund?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0498,An ATM fee was attached to my recent withdrawal.,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0499,I am still awaiting the completion of the transaction.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0500,Can this app help me exchange currencies?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0501,"My things were stolen yesterday and I can't use any apps or anything, so I am going to need some help.",account,none,account,account,account,account,account,account,account,account
+t0502,My phone was stolen,account,account,account,account,account,account,account,account,account,account
+t0503,I broke my card,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0504,My phone was stolen yesterday.  What should I do?,account,account,account,account,account,account,account,account,account,account
+t0505,I made a transfer and am still waiting.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0506,"Could it be that I deactivated my card, its not working?",cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0507,Can I directly transfer my salary onto here?,payments,payments,payments,topup_cash,payments,payments,payments,payments,payments,payments
+t0508,what instructions do i need to bake a cake from scratch,none,none,none,none,none,none,none,none,none,none
+t0509,tack on a gallon of milk to the grocery list,none,none,none,none,none,topup_cash,none,none,none,none
+t0510,"How do I reset my PIN, I can't seem to use my card?",cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0511,I was wondering whether exchanging currencies can be done on this app.,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0512,how many people are jobless in america,none,none,none,none,none,none,account,account,account,none
+t0513,Is my country supported,account,account,account,account,account,none,account,account,account,account
+t0514,do you know where the remote is,none,none,none,none,none,cards,cards,none,none,none
+t0515,Will my friend be able to top off my account?,topup_cash,none,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0516,Why was my payment cancelled?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0517,I wanted to use my contactless at the metro today but it didn't accept it!,cards,cards,cards,cards,none,cards,cards,cards,cards,cards
+t0518,i need you to order a new pair of eyeglasses for me,none,none,none,none,none,cards,payments,payments,payments,none
+t0519,I want to change my address.,account,account,account,account,account,account,account,account,account,account
+t0520,What do I have to do to get a Visa credit card?,cards,cards,none,none,cards,cards,cards,cards,cards,cards
+t0521,I took out cash abroad and the exchange rate isn't correct.,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0522,My contactless payments have not been completed successfully.,cards,payments,payments,payments,payments,cards,cards,none,payments,payments
+t0523,What should I do to verify my identity?,account,account,account,account,account,account,account,account,account,account
+t0524,"unhappy with you, how to delete account",account,none,account,account,account,account,account,account,account,account
+t0525,I made a withdrawal from my account but it has not posted?,topup_cash,topup_cash,topup_cash,topup_cash,payments,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0526,can you check how many steps i have walked in the last week from my phone app,none,account,none,none,none,none,account,none,none,none
+t0527,My bank statement doesn't show the cash deposit I made recently.,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0528,app doesnt think its me,account,none,account,account,account,account,account,account,account,account
+t0529,give me a recommendation for a local landscaper,none,none,none,none,none,none,none,none,none,none
+t0530,Why does my account have a pending cash withdrawal?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0531,What do you need to verify my identity?,account,account,account,account,account,account,account,account,account,account
+t0532,I had a wrong fee charged at this ATM.,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0533,Can I see that history on my funds and where they came from?,account,none,account,account,account,account,account,account,account,account
+t0534,I need help getting the virtual card to work.,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0535,"If I am overseas, how do I change my pin?",cards,cards,account,cards,account,cards,cards,cards,cards,cards
+t0536,Where are the options to top up with a cheque on my account?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0537,find engineering programs to apply to,none,none,none,none,none,none,none,none,none,none
+t0538,How do I do a successful transfer to an account?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0539,I need to activate my card can you do that now?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0540,I just lost my wallet and I see that they are already withdrawing money from my account. How can I stop this?,topup_cash,topup_cash,payments,topup_cash,payments,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0541,I do not have what is required to prove my identity,account,account,account,account,account,account,account,account,account,account
+t0542,tell me what the best shampoo is for someone with dry scalp,none,none,none,none,none,none,none,none,none,none
+t0543,make a reminder to pay the mortgage,none,payments,payments,none,none,none,payments,none,none,none
+t0544,look up daily dog kennels in my area,none,none,none,none,none,none,account,none,none,none
+t0545,remind me what my weight loss goals are,none,none,none,none,none,none,none,none,none,none
+t0546,I need to do a refund,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0547,I was charged a fee for a card payment. Why?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0548,Has my top up been reverted?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0549,Will I get charged for topping off my card?,fees_fx,fees_fx,fees_fx,topup_cash,cards,none,fees_fx,fees_fx,fees_fx,fees_fx
+t0550,I didn't buy this twice,payments,none,payments,payments,payments,payments,payments,payments,payments,payments
+t0551,I only own one other credit card from the USA. Will it be accepted?,fees_fx,cards,cards,cards,cards,cards,fees_fx,fees_fx,fees_fx,fees_fx
+t0552,Is there a transfer fee?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0553,There is a odd withdrawal on my account.,topup_cash,topup_cash,topup_cash,topup_cash,payments,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0554,How can I check the source of funds?,account,account,account,account,account,account,account,account,account,account
+t0555,I have a direct debit charge that I do not recognize,payments,payments,payments,payments,fees_fx,payments,payments,payments,payments,payments
+t0556,Can I top up using an international card,fees_fx,topup_cash,topup_cash,topup_cash,cards,fees_fx,none,fees_fx,topup_cash,topup_cash
+t0557,Where do I go to change GBP?,fees_fx,none,fees_fx,fees_fx,account,cards,cards,cards,cards,cards
+t0558,Will it cost more money if my currency needs to be exchanged?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0559,I need to change my account details,account,none,account,account,account,account,account,account,account,account
+t0560,Why can't I find my PIN?,cards,cards,cards,cards,account,cards,cards,cards,cards,cards
+t0561,when will nightwish be touring through my city,none,none,none,none,none,none,cards,cards,cards,none
+t0562,How long do i have to wait for a transfer to reach my account?,payments,payments,fees_fx,fees_fx,payments,payments,payments,payments,payments,payments
+t0563,show video of hair styling tips,none,none,none,none,none,none,none,none,none,none
+t0564,I cannot use my card.,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0565,Are the top-ups limited?,topup_cash,topup_cash,fees_fx,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0566,I checked the app and saw an extra cash withdrawal that I didn't authorize,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0567,what are some interesting things i can do while in raleigh,none,none,none,none,none,none,none,none,none,none
+t0568,"My work sends me all over the world, can I get a discount for all the money I have to exchange?",fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,none,fees_fx,fees_fx
+t0569,If there isn't much money left can it automatically top-up?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0570,The atm won't give my card back!,cards,topup_cash,topup_cash,cards,payments,cards,cards,cards,cards,cards
+t0571,What steps do I need to take to close my account?,account,account,account,account,account,none,account,account,account,account
+t0572,book a car rental to miami florida today,none,none,none,none,none,none,none,none,none,none
+t0573,How long with my cash withdrawal stay pending for?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0574,What is a disposable virtual card?,cards,cards,none,cards,cards,cards,cards,cards,cards,cards
+t0575,Do you know if my top-up has been cancelled?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0576,How do I use a disposable virtual card?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0577,What can I do if contactless doesn't work?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0578,tell me who gives the best motivational speeches on the web,none,none,none,none,none,none,none,none,none,none
+t0579,Show me how to change my pin?,cards,cards,cards,account,cards,cards,cards,cards,cards,cards
+t0580,Can my 19 year old daughter open a savings account at the bank?,account,none,account,account,account,account,account,account,account,account
+t0581,Am I allowed to use any card to make a payment?,cards,payments,payments,none,cards,cards,cards,none,none,none
+t0582,where is the colosseum,none,none,none,none,none,none,account,account,none,none
+t0583,what are the different types of tvs,none,none,none,none,none,cards,none,none,none,none
+t0584,Why doesn't the app believe I am who I say I am?,account,none,account,account,account,none,account,none,account,account
+t0585,"I see my top-up was canceled, but why?",topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0586,Do all ATMs take this card?,topup_cash,topup_cash,cards,cards,cards,cards,cards,none,cards,cards
+t0587,Is there a disposable virtual card I can order?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0588,what happened with the summit between trump and jong,none,none,none,none,none,topup_cash,topup_cash,none,none,none
+t0589,What type of deposits do you accept into my account?,topup_cash,topup_cash,topup_cash,topup_cash,account,none,fees_fx,none,topup_cash,topup_cash
+t0590,I have been charged a fee for paying with card,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0591,How come I don't see my deposit in my account yet?,topup_cash,topup_cash,topup_cash,topup_cash,payments,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0592,I need to find out what is the limit for top-ups.,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0593,"The transfer keeps failing , I tried to transfer some money to friends this morning but it keeps getting rejected for some reason, Would you please check the issue ?",payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0594,"I might need AUD instead of GBP, how to change?",fees_fx,none,fees_fx,fees_fx,account,cards,fees_fx,fees_fx,fees_fx,fees_fx
+t0595,Why is there a charge on my account for taking out cash?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0596,My transfer was declined,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0597,"i want to close an account but im not sure about setting up a new one in the future, what do you recommend",account,none,account,account,none,account,account,account,account,account
+t0598,Is their a fee for top ups?,fees_fx,fees_fx,fees_fx,fees_fx,topup_cash,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0599,can you please start the avatar movie for me,none,none,none,none,none,cards,none,none,none,none
+t0600,Why would my top up be cancelled?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0601,how can i change my details,account,none,account,account,account,account,account,account,account,account
+t0602,how do i know if it is time to replace my tires,none,none,none,none,none,none,none,none,none,none
+t0603,How to I transfer my funds into my account?,payments,payments,payments,topup_cash,payments,payments,payments,payments,payments,payments
+t0604,What extra charges are there?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0605,What cards to do you support to top up.,fees_fx,topup_cash,fees_fx,topup_cash,cards,none,none,fees_fx,fees_fx,fees_fx
+t0606,display history of sparta,none,none,none,none,none,none,account,none,none,none
+t0607,I want my account deleted!,account,none,account,account,account,account,account,account,account,account
+t0608,Is there any way to verify who I am?,account,account,account,account,account,account,account,account,account,account
+t0609,what are the new player rankings for the nhl,none,none,none,none,none,none,none,none,none,none
+t0610,i must get a hotel in phoenix near chase field from january 4th to the 8th,none,none,none,none,none,cards,cards,cards,cards,none
+t0611,My new pin needs to be set.,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0612,Why am I being charged more ?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0613,how many carry ons can i take on a flight with southwestern to tampa,none,none,none,none,none,none,cards,none,none,none
+t0614,could you use the male voice,none,none,none,none,none,none,none,none,none,none
+t0615,what is the last time the living room was vacuumed,none,none,none,none,none,none,none,none,none,none
+t0616,search up someone who plays in a movie,none,none,none,none,none,account,account,none,none,none
+t0617,What countries do you do business in?,account,account,none,none,account,account,account,account,account,account
+t0618,What cards and currencies will suffice?,fees_fx,fees_fx,fees_fx,fees_fx,cards,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0619,What happened to my top-up?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0620,I think my top up did not work,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0621,How old does my kids need to be to open an account?,account,account,account,account,account,account,account,account,account,account
+t0622,"To add money to my account, what currencies can I use?",fees_fx,fees_fx,fees_fx,topup_cash,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0623,How long should my new card take to arrive?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0624,My cash withdrawal was partly declined,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0625,The person I sent money to hasn't gotten it yet!,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0626,I am not able to use the app since I forgot my phone at the hotel I was staying at.,account,account,account,account,account,account,account,account,account,account
+t0627,are you a pet owner and what kind,none,none,none,none,none,none,none,none,none,none
+t0628,will i need a plug converter when i visit costa rica,none,none,none,none,none,none,none,none,none,none
+t0629,I need to edit the personal details section of my account,account,account,account,account,account,account,account,account,account,account
+t0630,Can you give me information about verification code?,topup_cash,account,none,account,account,account,account,none,account,account
+t0631,Would it be possible to get another card?,cards,cards,account,account,cards,cards,cards,cards,cards,cards
+t0632,How do you verify an identity?,account,account,account,account,account,account,account,account,account,account
+t0633,Should I just wait until the post office sends a change of address form?,account,account,none,none,account,none,account,account,account,account
+t0634,My withdrawal was cancelled.,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0635,Where can I find the top-up verification code?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0636,What age can sign up for services?,account,account,account,account,account,account,account,account,account,account
+t0637,"My card is stuck in the ATM, what can I do?",cards,topup_cash,cards,cards,cards,cards,cards,cards,cards,cards
+t0638,Where is the virtual card?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0639,i need to rent a car for may 10th to may 15th in lizton and i'd like a bmw,none,none,none,none,none,none,none,none,none,none
+t0640,Is there a limit for top-ups?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0641,good speaking to you,none,none,none,none,none,none,none,none,none,none
+t0642,My card stopped working,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0643,insert mowing on the chore list,none,none,none,none,none,none,none,none,none,none
+t0644,Is there an exchange fee?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0645,Can I receive a new card while I am in China?,cards,payments,account,account,cards,cards,cards,cards,cards,cards
+t0646,How do I make sure I don't run out of money on my card while traveling?,topup_cash,cards,topup_cash,account,cards,cards,cards,none,account,account
+t0647,What all am I required to show for the identity check?,account,account,account,account,account,account,account,account,account,account
+t0648,How long does it take for a payment to go thru? I made one a few days ago and it has not been cleared yet.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0649,I tried to withdraw money but I was declined!,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0650,can i share my location with david,none,none,none,none,none,none,account,none,none,none
+t0651,Why was the exchange rate different when I withdrew my cash?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0652,Who accepts my card?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0653,Can I have a card after my first one?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0654,why isnt my account allowing transfers,payments,payments,account,account,payments,payments,payments,payments,payments,payments
+t0655,how can i improve my golf swing,none,none,none,none,none,none,none,none,none,none
+t0656,Can I change my currency from USD to EUR?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0657,"If I want a physical card, do I have to pay anything?",cards,payments,account,cards,cards,cards,cards,cards,cards,cards
+t0658,How come my disposable virtual card used to pay for a gym subscription got rejected?,cards,payments,cards,cards,cards,cards,cards,cards,cards,cards
+t0659,Please explain to me the circumstances in which my card payment would be reverted?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0660,What are the steps to activating a new card?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0661,I have to verify the source of my funds,account,account,account,account,account,account,account,account,account,account
+t0662,I was at the store earlier and my virtual card didn't work. What's the solution for this problem?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0663,find out for me when my car is next due for an oil change,none,none,none,none,none,none,none,none,none,none
+t0664,What are your policies for card transfers?,payments,payments,payments,fees_fx,cards,cards,cards,none,fees_fx,fees_fx
+t0665,why was my transfer declined,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0666,Are there any documents needed for the identity check?,account,account,account,account,account,account,account,account,account,account
+t0667,My credit card was declined.,payments,payments,cards,cards,payments,payments,payments,payments,payments,payments
+t0668,I'm tired of all the problems I've had. I want to quit this account!,account,none,account,account,account,account,account,account,account,account
+t0669,do i need to get any shots before i travel to liberia,none,none,none,none,none,none,none,none,none,none
+t0670,Why did it decline my payment?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0671,I a having trouble proving my identity,account,account,account,account,account,account,account,account,account,account
+t0672,Are you able to locate my card?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0673,How long can an EU transfer take?,payments,payments,fees_fx,fees_fx,payments,payments,payments,payments,payments,payments
+t0674,What is the highest limit for Auto Top?,topup_cash,none,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0675,My card was declined today when eating and I need to know what's wrong.,cards,payments,cards,cards,cards,cards,cards,cards,cards,cards
+t0676,How do I order a new card before It expires?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0677,How can I tell where my funds came from?,account,none,account,account,account,account,account,account,account,account
+t0678,how many people live in vermillion,none,none,none,none,none,none,account,account,account,none
+t0679,This rate is too low. Are you sure your using the right exchange rate.,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0680,Double check your funds may be declined,payments,payments,payments,payments,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0681,Can I exchange money from abroad without additional costs?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0682,How many disposable cards can I make in a single day?,cards,cards,none,none,cards,cards,cards,cards,cards,cards
+t0683,Please tell me about SWIFT transfers at this bank.,fees_fx,payments,none,none,payments,payments,payments,payments,payments,payments
+t0684,Help me please!  My card was stolen!,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0685,are there any sales on liquor,none,none,none,none,none,none,none,none,none,none
+t0686,My credit card cancelled a payment for a purchase.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0687,i need to know what song this is that we're listening to,none,none,none,none,none,none,none,none,none,none
+t0688,What should I do with my atm that got stuck?,cards,topup_cash,topup_cash,topup_cash,topup_cash,cards,cards,cards,cards,cards
+t0689,sign me up for the slack employment forum,none,none,none,none,none,none,none,none,none,none
+t0690,How can I check the exchange rate applied to my transaction?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0691,I forgot my password,account,account,account,account,account,account,account,account,account,account
+t0692,How long does the cash withdrawal take to pend?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0693,"I think I want AUD and not GBP, can you help?",fees_fx,none,fees_fx,fees_fx,account,cards,cards,cards,cards,cards
+t0694,I tried to make a cash withdrawal and it was declined. Why did this happen?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0695,I have paid by my card but payment is still its coming as pending. I think there is some issue please check and let me know when the status will complete.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0696,Is it possible to use my credit card to transfer money?,topup_cash,payments,payments,payments,cards,none,none,topup_cash,topup_cash,topup_cash
+t0697,find out what song is currently on the speakers,none,none,none,none,none,none,none,none,none,none
+t0698,Why is there a direct debit payment on my app that is not from me?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0699,How do I make an exchange from one currency to another?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0700,I've been waiting longer than expected for my card.,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0701,I think something may have happened that caused a charge to show up twice.,payments,fees_fx,payments,payments,none,payments,payments,payments,payments,payments
+t0702,"My top-up failed, WHY?",topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0703,Can I use my account without verifying my identity?,account,account,account,account,account,account,account,account,account,account
+t0704,Where do you support?,account,none,none,none,account,none,none,none,none,none
+t0705,Where's the best place to get a disposable virtual card?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0706,whom do you work for,none,none,none,none,none,none,payments,payments,payments,payments
+t0707,Is there a limit to top-up amounts?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0708,can you please disconnect from my phone,none,account,none,none,account,account,account,account,account,account
+t0709,can you tell me about that tornado that just tore up alabama,none,none,none,none,none,none,none,none,none,none
+t0710,Is there a maximum amount of top-ups?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0711,I don't remember my code to get into the app.,account,none,account,account,account,none,account,account,account,account
+t0712,What is the exchange fee?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0713,"I tried to take money from my card, but it didn't work. Later I saw that the transaction is still in progress. What's goign on?",topup_cash,payments,payments,payments,payments,none,topup_cash,topup_cash,payments,payments
+t0714,How is the top-up card verified?,topup_cash,topup_cash,account,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0715,"The top-up has a definite problem! I regularly use your service and haven't had a problem before, but now the top-up just shows pending. Please tell my why it continues to show pending.",topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0716,Where can I view my PIN?,cards,cards,cards,cards,account,cards,none,cards,cards,cards
+t0717,I have forgotten my password.,account,account,account,account,account,account,account,account,account,account
+t0718,what kind of gas goes in,none,none,none,none,none,none,none,none,none,none
+t0719,what is the carry-on policy for flights on delta airlines,none,none,none,none,none,none,none,none,none,none
+t0720,why do i not have a virtual card,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0721,Can the card be mailed and used in Europe?,account,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0722,how soon will I see the transfer in my account?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0723,Can you get me my card fast?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0724,Where on the website do I go to link my card?,cards,cards,cards,none,cards,cards,cards,cards,cards,cards
+t0725,I accidentally blocked my PIN. How do I reset it?,cards,cards,cards,cards,account,cards,cards,cards,cards,cards
+t0726,Where do I order a virtual card from?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0727,why isnt top up working,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0728,"When I made a purchase last Saturday, I was charged extra. Did I receive the right exchange rate?",fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0729,tell me what my local park's policy is on letting dogs off of leashes,none,none,none,none,none,none,none,none,none,none
+t0730,What is this $1 charge on my statement?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0731,I did not get as much cash as I requested at the ATM.,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0732,What is the fee charged with this card payment?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0733,I was at an ATM and it swallowed my card.,cards,topup_cash,cards,cards,cards,cards,cards,cards,cards,cards
+t0734,I purchased an item and the exchange rate I was given was incorrect.,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0735,Unknown direct deposit,payments,topup_cash,payments,payments,payments,none,topup_cash,none,payments,payments
+t0736,the temperature at ac is what,none,none,none,none,none,none,none,none,none,none
+t0737,where is theft-top option?,topup_cash,none,none,none,topup_cash,topup_cash,none,none,none,none
+t0738,I want to delete my account. I'm unhappy with the service you're providing.,account,account,account,account,account,account,account,account,account,account
+t0739,pick out an excerise outfit for me,none,none,none,none,none,cards,none,none,none,none
+t0740,Is my card accepted everywhere?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0741,What age do I have to be?,account,account,account,account,account,account,account,account,account,account
+t0742,is there traffic on the way to work,none,none,none,none,none,none,none,none,none,none
+t0743,Where did your guys exchange rates come from?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0744,When trying to get more than one card is there a extra amount that needs to be paid?,cards,payments,topup_cash,topup_cash,cards,cards,cards,cards,cards,cards
+t0745,I made a cash withdrawal but the pending status is taking forever.,topup_cash,topup_cash,topup_cash,topup_cash,payments,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0746,make a list of decor i would need to have a titanic themed birthday party,none,none,none,none,none,cards,none,none,none,none
+t0747,how many cars average are on the road daily,none,none,none,none,none,none,none,none,none,none
+t0748,I need to verify my identity,account,account,account,account,account,account,account,account,account,account
+t0749,"I don't want the item, I bought it on accident, can I get a refund?",payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0750,Is my currency okay to add money with?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0751,"I will need to exchange currencies frequently, will I be able to get a discount?",fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0752,Why is my ATM cash withdrawal showing up as a pending transaction?,topup_cash,topup_cash,topup_cash,topup_cash,payments,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0753,Is it possible to verify a top up?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0754,Oh no!  I lost my card!  Help!,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0755,Show me please how to reset my passcode.,account,account,account,account,account,account,account,account,account,account
+t0756,I bought something but now I would like a refund. How do I do that?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0757,I can't top up my account using my American Express with Apple Pay.,cards,topup_cash,cards,cards,topup_cash,cards,cards,cards,cards,cards
+t0758,Is cash good to top up with?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0759,Why was the exchange rate wrong when I got cash,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0760,Why am I seeing a transfer fee?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0761,How do I delete my account?,account,account,account,account,account,account,account,account,account,account
+t0762,How can I top-up my card?,topup_cash,topup_cash,topup_cash,topup_cash,cards,none,topup_cash,topup_cash,topup_cash,topup_cash
+t0763,how often should my tires be changed,none,none,none,none,none,none,none,none,none,none
+t0764,What cards and currencies do you support?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0765,How are you determining your exchange rates?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0766,My transfer didn't go through.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0767,"My card's frozen, what can I do?",cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0768,Can I freeze my card right now?,cards,cards,account,cards,cards,cards,cards,cards,cards,cards
+t0769,The ATM gave me the wrong amount of cash today when I went to withdraw. The app says it was more.,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0770,Where is the virtual card located?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0771,speak in german,none,none,account,none,none,none,none,none,none,none
+t0772,i need to know when i should change my tires,none,none,none,none,none,none,none,none,none,none
+t0773,Can you look to make sure the exchange rate is correct,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0774,How do I go about setting up an account for my daughter?,account,none,account,account,account,account,account,account,account,account
+t0775,What are the ways for others to transfer me money?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0776,Why doesn't a return show up im my account from a purchase I made?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0777,What happens if a merchant doesn't accept a payment?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0778,My address has changed.,account,account,account,account,account,account,account,account,account,account
+t0779,please clean the car windows,none,none,none,none,none,none,none,none,none,none
+t0780,I want to know why I have been unable to withdrawn funds.,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0781,I can't find my password,account,account,account,account,account,account,account,account,account,account
+t0782,How do I receive my physical card,cards,payments,cards,cards,cards,cards,cards,cards,cards,cards
+t0783,Do you know why my card payment did not work?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0784,has there been anything breaking this afternoon,none,none,none,none,none,none,none,cards,cards,none
+t0785,Do you have a top-up limit?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0786,Are there any fees for top ups?,fees_fx,fees_fx,fees_fx,fees_fx,topup_cash,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0787,Where is the auto top-up option?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0788,look for a position similar to mine that is open around my area,none,none,none,none,none,none,account,none,none,none
+t0789,michael will reserve a table for two at 7:00pm for olive garden,none,none,none,none,none,cards,cards,none,none,none
+t0790,Where will I find my card?,cards,cards,cards,account,cards,cards,cards,cards,cards,cards
+t0791,Which credit or debit cards can I use to top up?,fees_fx,topup_cash,cards,topup_cash,topup_cash,topup_cash,fees_fx,fees_fx,fees_fx,fees_fx
+t0792,I attempted to get cash but was declined.,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0793,What's the process for ID verification?,account,account,account,account,account,topup_cash,account,none,account,account
+t0794,I ordered a card but it has not arrived. Help please!,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0795,Why can't I see the top-up amount I just added to my account?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0796,What is the number of days I have to wait for my Europe transfer?,payments,payments,fees_fx,fees_fx,payments,payments,payments,payments,payments,payments
+t0797,How long does it take to get my card? Can I choose when to receive it?,cards,payments,cards,cards,cards,cards,cards,cards,cards,cards
+t0798,I wasn't applied the correct exchange rate for an item I bought,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0799,I paid with card and I think there was a fee applied.,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0800,I would like to order a disposable virtual card. How can I do this?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0801,Someone needs to make me aware when there are extra charges for payments. I happened to be looking at the app earlier and noticed a charge associated to a payment that was extra that no one made me aware of before at all.,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0802,Why did I get blocked?,cards,none,account,account,topup_cash,cards,cards,cards,cards,cards
+t0803,What is the exchange rate like on this app?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0804,Why is there an extra charge for money that was withdrawn?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0805,What is the maximum I can transfer before I incur fees?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0806,Do you accept exchanges to EUR?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0807,What are the charges for US cards with top up.,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0808,What exchange rates do you offer?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0809,does cutting down the rain forest really add to global warming,none,none,none,none,none,none,none,none,none,none
+t0810,Why am I being asked to have an identity check,account,account,account,account,account,account,account,account,account,account
+t0811,Cancel my last transfer,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0812,Is there a fee when you pay with your card?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0813,Help me.  There is a Direct Debit that I didn't make.,payments,payments,payments,payments,topup_cash,none,none,none,payments,payments
+t0814,I don't recognise a cash withdrawal,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0815,Can I find the origination of my funds?,account,none,account,account,account,account,account,account,account,account
+t0816,"Fix your system. I can't make transfers, I've tried like 5 times already.",payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0817,what name do you want me to use,none,none,none,none,none,account,none,none,none,none
+t0818,How can I transfer money to my account?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0819,"I'm not in the UK, is it possible for me to still get a card?",account,cards,account,account,cards,cards,account,account,account,account
+t0820,"I need to make a transfer, what will the fee be?",fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0821,How can I lookup where funds came from?,account,none,account,account,account,account,account,account,account,account
+t0822,Can I reactivate my lost card that I found this morning in my jacket pocket?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0823,are there any shots i need to travel to karachi,none,none,none,none,none,cards,none,none,none,none
+t0824,Is there a fee for exchanging cash?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0825,Can I use this app to change dollars into euros?,fees_fx,none,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0826,can a robot really travel back in time,none,none,none,none,none,none,none,none,none,none
+t0827,is apple pay eligible for top up,cards,topup_cash,cards,cards,none,topup_cash,cards,cards,cards,cards
+t0828,Why does the app revert a payment?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0829,Can I top up by cheque?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0830,"While I was checking out in the grocery store, I realized I needed cash so I requested some.  However, I noticed there was a fee for this transaction.  Why did I get charged a fee?",fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0831,Is there any place I cannot use my card?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0832,can you look up how i shoot a time lapse video on my iphone camera or is it even possible,none,none,none,none,none,none,account,none,none,none
+t0833,"I noticed an extra $1 charge on my statement, can you tell me why that is?",fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0834,"I've just moved address from a place in Durham to a place in Walton-On-The-Naze.  I have a new landlord at my new house and they haven't got my payment but I know I sent it on time, can you check they got it please?",payments,account,account,account,payments,payments,payments,payments,payments,payments
+t0835,I cannot verify my identity,account,account,account,account,account,account,account,account,account,account
+t0836,do i need a converter for my electronics when i go to that coutntry,none,none,none,none,none,none,none,none,none,none
+t0837,tell me what the status is for my aa flight,none,none,none,none,account,none,none,cards,none,none
+t0838,how long are my tires expected to last before needing to be replaced,none,none,none,none,none,none,none,none,none,none
+t0839,Why are my payments showing pending?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0840,Can I have a second card?,cards,cards,account,account,cards,cards,cards,cards,cards,cards
+t0841,"I would like an account for my children, how do I go about doing this?",account,none,account,account,account,account,account,account,account,account
+t0842,So I just put my top-up into the card and it hasn't changed.,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0843,I have an unauthorized transaction on my statement,payments,payments,payments,payments,payments,payments,cards,none,payments,payments
+t0844,I sent my friend some money a few hours ago but she has not received it yet. She really needs it. How long does this take?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0845,book a flight to los angeles from las vegas on american airlines,none,none,none,none,none,cards,none,none,none,none
+t0846,Why is my transfer not done yet?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0847,Is there currency exchange on this app?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0848,The app reverted my action when I topped up.,topup_cash,none,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0849,Why is your exchange rate for my card payment wrong,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0850,find available letter writing classes at the local community college,none,none,none,none,none,none,account,account,none,none
+t0851,Is there a specific type you need for identity verification?,account,account,account,account,account,account,account,account,account,account
+t0852,give me a summary of today's meetings,none,none,none,none,none,none,none,none,none,none
+t0853,How do I transfer money using a credit card?,topup_cash,payments,payments,payments,fees_fx,none,none,none,payments,payments
+t0854,How do I freeze my account?,cards,none,account,account,account,none,none,none,account,account
+t0855,I keep checking my bank statements but I don't see a refund that I've requested from a seller. Can you ensure that I receive the refund from the seller?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0856,I need help resetting my passcode to access my app.,account,account,account,account,account,account,account,account,account,account
+t0857,How do your exchange rates work?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0858,what do i need to make macaroni,none,none,none,none,none,none,none,none,none,none
+t0859,"I didn't get as much cash as I asked for from the ATM, why?",topup_cash,topup_cash,topup_cash,topup_cash,fees_fx,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0860,what's the latest vc funded company,none,none,none,none,none,none,none,none,none,none
+t0861,Why can't I use my American Express with Apple Pay to top up my account?,cards,topup_cash,cards,cards,topup_cash,cards,cards,cards,cards,cards
+t0862,Is there a discount for frequently exchanging currencies?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0863,How do I get my paycheck through this?,payments,none,payments,payments,topup_cash,payments,payments,payments,payments,payments
+t0864,"Hi. I just withdrew cash from an ATM and received the wrong amount. However, my app shows the correct amount I withdrew. How do I get the rest of the cash?",topup_cash,topup_cash,topup_cash,topup_cash,payments,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0865,Is my salary eligible for this?,payments,none,account,account,account,payments,payments,payments,payments,payments
+t0866,Your exchange rate is totally wrong for my card payment,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0867,I'm at an ATM and withdrew 30 pounds and was only given 10. What should I do?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0868,can you tell me why my transfer failed?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0869,Why is my virtual card is being declined?,cards,payments,cards,cards,cards,cards,cards,cards,cards,cards
+t0870,I would like to know how I can verify my Identity.,account,account,account,account,account,account,account,account,account,account
+t0871,Now that I live in the US how can I get a card?,account,cards,account,account,cards,account,account,account,account,account
+t0872,I have a pending payment from stuff I bought this morning.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0873,The exchange rates are?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0874,Why do you need so much information to verify my identity?,account,account,account,account,account,account,account,account,account,account
+t0875,Could you explain why my top-up has gone through yet?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0876,Why do you require all my identity details?,account,account,account,account,account,account,account,account,account,account
+t0877,What do I do if I think someone managed to get my card information?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0878,Why was a transfer to an account not allowed?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0879,I had cash transferred but the balance did not change.,payments,topup_cash,payments,topup_cash,payments,payments,payments,payments,payments,payments
+t0880,What's the deal with no cryptocurrency on your app?,payments,fees_fx,none,none,topup_cash,none,none,none,none,none
+t0881,the oven be set at 350,none,none,none,none,none,none,none,none,none,none
+t0882,Can you explain your exchange rate policy to me?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0883,for some reason I am having a problem with verifying my identity.,account,account,account,account,account,account,account,account,account,account
+t0884,Why didn`t my topup go through?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0885,I was mugged and everything taken.  What do I do to protect my account?,account,none,account,account,account,none,none,none,account,account
+t0886,I am waiting for a pending money transfer to process.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0887,Why did the disposable virtual card which I used to pay a gym subscription get denied?,cards,payments,cards,payments,cards,cards,cards,cards,cards,cards
+t0888,My top-up was revoked.,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0889,My card was denied at an ATM earlier today but the transaction is pending. Please cancel it as I did not receive my money.,topup_cash,topup_cash,payments,payments,payments,payments,topup_cash,topup_cash,topup_cash,topup_cash
+t0890,Why did the ATM machine fail to give me a cash withdrawal?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0891,How does tranferring money into my account work?,payments,none,payments,payments,payments,payments,payments,payments,payments,payments
+t0892,Can a card stop working?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0893,has ko gone up or down,none,none,none,none,none,topup_cash,topup_cash,none,none,none
+t0894,Can I have a auto top-up when my account is short?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0895,"I received my new card, but I don't see it in the app anywhere.  What do I do?",cards,payments,cards,cards,cards,cards,cards,cards,cards,cards
+t0896,Is it acceptable to use my card anywhere?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0897,Why hasn't my recipient received their money?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0898,What is the best way to exchange currency between USD and GBP using your app?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0899,I transferred some money but it is yet to arrive.,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0900,I have friends that would like to top-up my account is that possible?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0901,what's the food can easily get in canada,none,none,none,none,none,none,none,none,none,none
+t0902,tell me how long milk stays good in the fridge,none,none,none,none,none,none,none,none,none,none
+t0903,"It's been two weeks, why has the transaction for $1.00 not been reversed?",fees_fx,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0904,Is using my card free?,fees_fx,cards,fees_fx,fees_fx,cards,cards,cards,cards,cards,cards
+t0905,"Hi,  Please help me, as i have transferred some amount but receiver did not get the same amount. He received a bit less. Due to this again i need to transfer the difference.   I have transferred money but beneficiary's account is credited with less amount. Now i have transfer the difference of the amount. I think there is some issue, could you please look into this.",fees_fx,payments,payments,payments,payments,payments,fees_fx,fees_fx,fees_fx,fees_fx
+t0906,How do the disposable cards work?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0907,The app reverted what I topped up.,topup_cash,none,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0908,Are there any limits to how many disposable cards I can use?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0909,Does topping up my card have a fee?,fees_fx,fees_fx,fees_fx,topup_cash,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0910,"I transferred my funds, why did it not go through?",payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0911,How can I transfer money from an outside bank?,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0912,Please advise what is the exchange rate,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0913,Why are there fees for card usage?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0914,How do i finalize a card payment,payments,payments,payments,payments,cards,cards,payments,payments,payments,payments
+t0915,Am I able to change my PIN at any cash machines?,cards,topup_cash,cards,none,account,cards,cards,cards,cards,cards
+t0916,Can i make transactions before identity verification is complete?,account,account,account,account,account,account,account,account,account,account
+t0917,i have not received my card,cards,payments,cards,cards,cards,cards,cards,cards,cards,cards
+t0918,Can I be given a new passcode?,account,account,account,account,account,account,account,account,account,account
+t0919,what are the last 4 digits of my credit card number,none,cards,cards,none,cards,cards,cards,none,none,none
+t0920,From what countries can I use this product?,account,account,account,none,account,none,account,account,account,account
+t0921,I got charged and extra fee when I transferred money so why was I charged?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0922,can i swap chili for sloppy joe mix in the recipe,none,none,none,none,none,none,fees_fx,fees_fx,fees_fx,none
+t0923,Is it permissible to hold money in multiple currencies?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0924,I have been charged with a fee for paying with my card.,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0925,At which ATMs can I use this card?,topup_cash,topup_cash,cards,cards,cards,cards,topup_cash,topup_cash,topup_cash,topup_cash
+t0926,why hasn't my top up gone through yet,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0927,Why won't my passcode work?,account,account,cards,account,account,account,account,account,account,account
+t0928,schedule an appointment with the credit counselor for tuesday,none,none,none,none,none,none,none,none,none,none
+t0929,Do you have a list of exchange rates?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0930,tell me what's on my calendar for march 22nd,none,none,none,none,none,cards,cards,cards,cards,none
+t0931,can you assist me with the auto top up ?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0932,what is a good sink filter for water,none,none,none,none,none,none,none,none,none,none
+t0933,How do I make contactless work,cards,cards,cards,cards,account,cards,cards,cards,cards,cards
+t0934,Why did I get charged a fee when I tried to obtain cash?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0935,How can I top up with cash?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0936,If I need GBP instead of AUD what do I do?,fees_fx,none,fees_fx,fees_fx,account,none,none,none,fees_fx,fees_fx
+t0937,What is the point of an identity check?,account,account,account,account,account,account,account,account,account,account
+t0938,Why hasn't my balance increased after depositing a check?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0939,I want this amount reversed out of my account.,payments,none,payments,payments,payments,none,none,none,payments,payments
+t0940,can you tell me how to solve simple algebraic equations with one variable,none,none,none,none,none,none,none,none,none,none
+t0941,What is the youngest age in order to have an account?,account,account,account,account,account,account,account,account,account,account
+t0942,My card is being used online to make a bunch of purchases! Someone else is using it fraudulently. Can you help me freeze it?,cards,payments,cards,cards,cards,cards,cards,cards,cards,cards
+t0943,I'd like more information about choosing a Visa or Mastercard.,cards,cards,cards,cards,account,cards,cards,cards,cards,cards
+t0944,Why did my cash get charged a fee that should not be there.,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0945,is the stop sign around the corner still knocked over,none,none,none,none,none,none,none,none,none,none
+t0946,How did my top-up fail?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0947,How do I make my virtual card work?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0948,"When considering currency holdings and exchanges, what fiat currencies are supported?",fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0949,"Once my card expires, what should I do?",cards,cards,cards,account,cards,cards,cards,cards,cards,cards
+t0950,I need help finding the verification code for my top-up card.,topup_cash,topup_cash,topup_cash,topup_cash,cards,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0951,find me a place to stay in jacksonville near the stadium from january 1st through 3rd,none,none,none,none,none,none,none,none,none,none
+t0952,My phone was stolen so I no longer have access to the app.,account,account,account,account,account,account,account,account,account,account
+t0953,before i embark on a trip to europe should i get more shots,none,none,none,none,none,cards,none,none,none,none
+t0954,Why isn't my top up showing on my wallet?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0955,where will the next olympics be hosted,none,none,none,none,none,none,account,account,account,none
+t0956,give me information on the oscars,none,none,none,none,none,none,none,none,none,none
+t0957,Where in the app can I find my PIN?,cards,cards,cards,cards,account,cards,cards,cards,cards,cards
+t0958,the tv turn it on,none,none,none,none,none,none,none,none,none,none
+t0959,Will it automatically top-up money if there isn't a lot left?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0960,What things do I need to verify my identity?,account,account,account,account,account,account,account,account,account,account
+t0961,I moved.  I need to update my details.,account,none,account,account,account,account,account,account,account,account
+t0962,My card is gone I think it was stolen,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0963,When will the card arrive?,cards,cards,cards,cards,cards,cards,cards,cards,cards,cards
+t0964,Can I get one of your cards in the EU,account,cards,cards,none,cards,cards,cards,none,none,none
+t0965,What steps must I follow to get a Visa credit card?,cards,cards,cards,none,cards,cards,cards,cards,cards,cards
+t0966,How come I was charged extra when I withdrew cash?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0967,read the phone number for mom in my phone contacts,none,account,none,none,none,account,account,account,account,account
+t0968,can you really get arrested for yelling fire in a crowded theater,none,none,none,none,none,none,none,none,none,none
+t0969,does it cost to exchange currencies?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0970,"Hi. I'm a new customer to your system and I think something isn't working right - or maybe it is. Maybe you can confirm. I tried to top up today (my first time ever) and it's been stuck at ""pending"" for over an hour now. Is it supposed to do this or is there something wrong in the system?",topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0971,What would lead to my top up still pending?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0972,is there a vaccine for ebola,none,none,none,none,none,none,none,none,none,none
+t0973,i need the conversion between a cup and a tablespoon,none,none,none,none,none,none,none,none,none,none
+t0974,What is the extra  €1 fee in my statement,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0975,How old do my kids have to be to use your service?,account,account,account,account,account,account,account,account,account,account
+t0976,Do you do SWIFT transfers?,fees_fx,payments,payments,payments,payments,payments,fees_fx,fees_fx,fees_fx,fees_fx
+t0977,Where is the closest Mastercard ATM?,topup_cash,topup_cash,none,none,account,cards,topup_cash,topup_cash,topup_cash,topup_cash
+t0978,Where do I link the new card?,cards,cards,cards,account,cards,cards,cards,cards,cards,cards
+t0979,My top up was denied in the app.,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0980,The exchange rate you gave me for my cash withdrawal is wrong,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0981,finish the final touches on my newest robotic creation,none,none,none,none,none,none,none,none,none,none
+t0982,help me with my transfer,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0983,I'm attempting to top-up my account but it has been pending for an hour.,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0984,It doesn't let me verify my identity.,account,account,account,account,account,account,account,account,account,account
+t0985,I bought some things this morning but the payment shows that it is pending,payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0986,What would be the reason there's an extra fee on my statement?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0987,"I need to cancel my recent transfer immediately, I made a mistake there, please help quickly before it goes through",payments,payments,payments,payments,payments,payments,payments,payments,payments,payments
+t0988,what's the highest rated social services non-profit,none,none,none,none,none,none,none,none,none,none
+t0989,Can I use this card at an ATM?,topup_cash,topup_cash,cards,cards,cards,cards,topup_cash,topup_cash,topup_cash,topup_cash
+t0990,what shots do i need if i'm travelling to odessa,none,none,none,none,none,none,none,none,none,none
+t0991,How do I go forth verifying my top-up card?,topup_cash,topup_cash,topup_cash,account,cards,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0992,Why is my withdrawal still pending?,topup_cash,topup_cash,topup_cash,topup_cash,payments,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0993,I forgot the code to access the app.,account,none,account,account,account,account,account,account,account,account
+t0994,Why was there a fee for my transfer?,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx,fees_fx
+t0995,I am sick of this damn company and want to close out my account.,account,none,account,account,none,account,account,account,account,account
+t0996,How do I enable auto-top up?,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0997,Why does my account not accept cash deposits?,topup_cash,topup_cash,account,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash,topup_cash
+t0998,How do I open up an account for my child?,account,none,account,account,account,account,account,account,account,account
+t0999,I need a new passcode.,account,account,account,account,account,account,account,account,account,account
